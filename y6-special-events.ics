@@ -3,46 +3,4 @@ VERSION:2.0
 PRODID:-//sebbo.net//ical-generator//EN
 NAME:YogaSix Edgewater — Special Events / Workshops
 X-WR-CALNAME:YogaSix Edgewater — Special Events / Workshops
-BEGIN:VEVENT
-UID:dbf9cfaa-2b79-4d49-ac38-384389205e68
-SEQUENCE:0
-DTSTAMP:20261208T221659Z
-DTSTART:20261219T020000Z
-DTEND:20261219T033000Z
-SUMMARY:Workshop 90 (Free for Members) — Amanda FK — 25 spots
-LOCATION:YogaSix Edgewater
-DESCRIPTION:Notes: Solstice Sound Bath & Yoga Nidra\nCapacity: 30\nWaitlis
- t: 0\nBook: https://members.yogasix.com/book/yogasix-edgewater/cr_10344840
- 7
-URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_103448
- 407
-END:VEVENT
-BEGIN:VEVENT
-UID:a4dfd754-e6d3-422c-bb49-68fd3ff85387
-SEQUENCE:0
-DTSTAMP:20261208T221659Z
-DTSTART:20261219T020000Z
-DTEND:20261219T033000Z
-SUMMARY:Workshop - 90 min ($40) — Amanda  F. — 29 spots
-LOCATION:YogaSix Edgewater
-DESCRIPTION:Notes: Solstice Sound Bath & Yoga Nidra\nCapacity: 30\nWaitlis
- t: 0\nBook: https://members.yogasix.com/book/yogasix-edgewater/cr_10344847
- 3
-URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_103448
- 473
-END:VEVENT
-BEGIN:VEVENT
-UID:882903db-0dd9-4e19-b4d8-b00f7c873c20
-SEQUENCE:0
-DTSTAMP:20261208T221659Z
-DTSTART:20261225T030000Z
-DTEND:20261225T040000Z
-SUMMARY:Special Class - 60 minute — Cassandra S — 26 spots
-LOCATION:YogaSix Edgewater
-DESCRIPTION:Notes: FREE Late Night Holiday Sound Bath\nCapacity: 30\nWaitl
- ist: 0\nBook: https://members.yogasix.com/book/yogasix-edgewater/cr_101702
- 826
-URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_101702
- 826
-END:VEVENT
 END:VCALENDAR
