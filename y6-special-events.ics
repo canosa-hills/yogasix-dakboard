@@ -3,4 +3,72 @@ VERSION:2.0
 PRODID:-//sebbo.net//ical-generator//EN
 NAME:YogaSix Edgewater — Special Events / Workshops
 X-WR-CALNAME:YogaSix Edgewater — Special Events / Workshops
+BEGIN:VEVENT
+UID:f1f8c134-4d49-44e7-931e-284643d3c5c1
+SEQUENCE:0
+DTSTAMP:20261211T041709Z
+DTSTART:20261219T020000Z
+DTEND:20261219T033000Z
+SUMMARY:Workshop 90 (Free for Members) — Amanda FK — 22 spots
+LOCATION:YogaSix Edgewater
+DESCRIPTION:Notes: Solstice Sound Bath & Yoga Nidra\nCapacity: 30\nWaitlis
+ t: 0\nBook: https://members.yogasix.com/book/yogasix-edgewater/cr_10344840
+ 7
+URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_103448
+ 407
+END:VEVENT
+BEGIN:VEVENT
+UID:2660d3f2-565b-42d4-ac93-556ea3396a9e
+SEQUENCE:0
+DTSTAMP:20261211T041709Z
+DTSTART:20261219T020000Z
+DTEND:20261219T033000Z
+SUMMARY:Workshop - 90 min ($40) — Amanda  F. — 29 spots
+LOCATION:YogaSix Edgewater
+DESCRIPTION:Notes: Solstice Sound Bath & Yoga Nidra\nCapacity: 30\nWaitlis
+ t: 0\nBook: https://members.yogasix.com/book/yogasix-edgewater/cr_10344847
+ 3
+URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_103448
+ 473
+END:VEVENT
+BEGIN:VEVENT
+UID:c5a127dd-688b-43ba-b471-8a6e1ed71ae0
+SEQUENCE:0
+DTSTAMP:20261211T041709Z
+DTSTART:20261225T030000Z
+DTEND:20261225T040000Z
+SUMMARY:Special Class - 60 minute — Cassandra S — 26 spots
+LOCATION:YogaSix Edgewater
+DESCRIPTION:Notes: FREE Late Night Holiday Sound Bath\nCapacity: 30\nWaitl
+ ist: 0\nBook: https://members.yogasix.com/book/yogasix-edgewater/cr_101702
+ 826
+URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_101702
+ 826
+END:VEVENT
+BEGIN:VEVENT
+UID:afbad396-2c58-417a-9497-94dd1c4ebe06
+SEQUENCE:0
+DTSTAMP:20261211T041709Z
+DTSTART:20270109T020000Z
+DTEND:20270109T033000Z
+SUMMARY:Workshop 90 (Free for Members) — Kelsey S — 30 spots
+LOCATION:YogaSix Edgewater
+DESCRIPTION:Notes: Circular Breathwork\nCapacity: 30\nWaitlist: 0\nBook: h
+ ttps://members.yogasix.com/book/yogasix-edgewater/cr_104853463
+URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_104853
+ 463
+END:VEVENT
+BEGIN:VEVENT
+UID:f1dd2ede-2112-479a-abdc-764f0a9cc92b
+SEQUENCE:0
+DTSTAMP:20261211T041709Z
+DTSTART:20270109T020000Z
+DTEND:20270109T033000Z
+SUMMARY:Workshop - 90 min ($45) — Kelsey  S. — 40 spots
+LOCATION:YogaSix Edgewater
+DESCRIPTION:Notes: Circular Breathwork\nCapacity: 40\nWaitlist: 0\nBook: h
+ ttps://members.yogasix.com/book/yogasix-edgewater/cr_104853465
+URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_104853
+ 465
+END:VEVENT
 END:VCALENDAR
