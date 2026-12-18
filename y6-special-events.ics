@@ -4,9 +4,9 @@ PRODID:-//sebbo.net//ical-generator//EN
 NAME:YogaSix Edgewater — Special Events / Workshops
 X-WR-CALNAME:YogaSix Edgewater — Special Events / Workshops
 BEGIN:VEVENT
-UID:5f9ac7a6-c9a8-4c5f-bccc-f2ea3bb9ee04
+UID:dcd9856c-05ce-4201-aae4-b9360d5602c6
 SEQUENCE:0
-DTSTAMP:20261218T190102Z
+DTSTAMP:20261218T224342Z
 DTSTART:20261219T020000Z
 DTEND:20261219T033000Z
 SUMMARY:Workshop 90 (Free for Members) — Amanda FK — 21 spots
@@ -18,12 +18,12 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_103448
  407
 END:VEVENT
 BEGIN:VEVENT
-UID:99b70413-edc0-4b3b-9d84-983d12f723b9
+UID:55c6d919-868d-49d6-81c7-ff9ea0de415f
 SEQUENCE:0
-DTSTAMP:20261218T190102Z
+DTSTAMP:20261218T224342Z
 DTSTART:20261219T020000Z
 DTEND:20261219T033000Z
-SUMMARY:Workshop - 90 min ($40) — Amanda  F. — 29 spots
+SUMMARY:Workshop - 90 min ($40) — Amanda  F. — 30 spots
 LOCATION:YogaSix Edgewater
 DESCRIPTION:Notes: Solstice Sound Bath & Yoga Nidra\nCapacity: 30\nWaitlis
  t: 0\nBook: https://members.yogasix.com/book/yogasix-edgewater/cr_10344847
@@ -32,12 +32,12 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_103448
  473
 END:VEVENT
 BEGIN:VEVENT
-UID:331c6e07-4290-45b3-bb25-b6ebac4d65b1
+UID:4402edae-0300-48fb-9821-f1b957682627
 SEQUENCE:0
-DTSTAMP:20261218T190102Z
+DTSTAMP:20261218T224342Z
 DTSTART:20261225T030000Z
 DTEND:20261225T040000Z
-SUMMARY:Special Class - 60 minute — Cassandra S — 23 spots
+SUMMARY:Special Class - 60 minute — Cassandra S — 20 spots
 LOCATION:YogaSix Edgewater
 DESCRIPTION:Notes: FREE Late Night Holiday Sound Bath\nCapacity: 30\nWaitl
  ist: 0\nBook: https://members.yogasix.com/book/yogasix-edgewater/cr_101702
@@ -46,9 +46,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_101702
  826
 END:VEVENT
 BEGIN:VEVENT
-UID:b204f4c4-2640-4f43-8845-4bc980762a0a
+UID:98295b8e-97a8-4cfc-80f1-f06b5eecab79
 SEQUENCE:0
-DTSTAMP:20261218T190102Z
+DTSTAMP:20261218T224342Z
 DTSTART:20270109T020000Z
 DTEND:20270109T033000Z
 SUMMARY:Workshop 90 (Free for Members) — Kelsey S — 30 spots
@@ -59,9 +59,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_104853
  463
 END:VEVENT
 BEGIN:VEVENT
-UID:5edcbb40-6fe0-4c31-b8dc-f7226b5bd442
+UID:19420c2c-9098-4ffc-be11-5c70471f36f1
 SEQUENCE:0
-DTSTAMP:20261218T190102Z
+DTSTAMP:20261218T224342Z
 DTSTART:20270109T020000Z
 DTEND:20270109T033000Z
 SUMMARY:Workshop - 90 min ($45) — Kelsey  S. — 40 spots
@@ -72,9 +72,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_104853
  465
 END:VEVENT
 BEGIN:VEVENT
-UID:93e6eb02-039b-4440-a3df-1e0be04ff744
+UID:c658f5f9-0bfc-47bb-9d2b-cc1a13303793
 SEQUENCE:0
-DTSTAMP:20261218T190102Z
+DTSTAMP:20261218T224342Z
 DTSTART:20270111T130000Z
 DTEND:20270111T140000Z
 SUMMARY:Workshop - 60 min ($100) — Jane K — 15 spots
