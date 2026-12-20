@@ -4,9 +4,9 @@ PRODID:-//sebbo.net//ical-generator//EN
 NAME:YogaSix Edgewater — Special Events / Workshops
 X-WR-CALNAME:YogaSix Edgewater — Special Events / Workshops
 BEGIN:VEVENT
-UID:0b8766ad-cd94-4d38-8d75-efe070231ae5
+UID:1d5d8a8e-50d0-446c-9a20-22d02e7ee438
 SEQUENCE:0
-DTSTAMP:20261220T160115Z
+DTSTAMP:20261220T185449Z
 DTSTART:20261225T030000Z
 DTEND:20261225T040000Z
 SUMMARY:Special Class - 60 minute — Cassandra S — 20 spots
@@ -18,9 +18,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_101702
  826
 END:VEVENT
 BEGIN:VEVENT
-UID:ed152e4e-167f-45b0-b466-4426b23658b6
+UID:0547b991-543a-460d-9580-7780e6926c41
 SEQUENCE:0
-DTSTAMP:20261220T160115Z
+DTSTAMP:20261220T185449Z
 DTSTART:20270109T020000Z
 DTEND:20270109T033000Z
 SUMMARY:Workshop 90 (Free for Members) — Kelsey S — 30 spots
@@ -31,9 +31,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_104853
  463
 END:VEVENT
 BEGIN:VEVENT
-UID:c3b36ad7-9882-4f3e-92e9-59d1e2038315
+UID:18b753e3-e149-4b73-95ba-8e689079af5b
 SEQUENCE:0
-DTSTAMP:20261220T160115Z
+DTSTAMP:20261220T185449Z
 DTSTART:20270109T020000Z
 DTEND:20270109T033000Z
 SUMMARY:Workshop - 90 min ($45) — Kelsey  S. — 40 spots
@@ -44,9 +44,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_104853
  465
 END:VEVENT
 BEGIN:VEVENT
-UID:fd735917-bb92-4659-9c95-c86560ba85c7
+UID:76267513-aee6-4c83-8a71-6663460ceabd
 SEQUENCE:0
-DTSTAMP:20261220T160115Z
+DTSTAMP:20261220T185449Z
 DTSTART:20270111T130000Z
 DTEND:20270111T140000Z
 SUMMARY:Workshop - 60 min ($100) — Jane K — 15 spots
@@ -55,18 +55,5 @@ DESCRIPTION:Notes: TXT TO BOOK-6wks-Sculpt Boot Camp\nCapacity: 16\nBook:
  https://members.yogasix.com/book/yogasix-edgewater/cr_105433028
 URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_105433
  028
-END:VEVENT
-BEGIN:VEVENT
-UID:c16cd2bd-2251-4f0f-beb2-810b787fb80d
-SEQUENCE:0
-DTSTAMP:20261220T160115Z
-DTSTART:20270118T130000Z
-DTEND:20270118T140000Z
-SUMMARY:Workshop - 60 min ($100) — Jane K — 16 spots
-LOCATION:YogaSix Edgewater
-DESCRIPTION:Notes: TXT TO BOOK-6wks-Sculpt Boot Camp\nCapacity: 16\nBook: 
- https://members.yogasix.com/book/yogasix-edgewater/cr_105433029
-URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_105433
- 029
 END:VEVENT
 END:VCALENDAR
