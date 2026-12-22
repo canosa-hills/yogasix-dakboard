@@ -4,12 +4,12 @@ PRODID:-//sebbo.net//ical-generator//EN
 NAME:YogaSix Edgewater — Special Events / Workshops
 X-WR-CALNAME:YogaSix Edgewater — Special Events / Workshops
 BEGIN:VEVENT
-UID:0be61148-3765-46bd-98bc-70fea54daf24
+UID:06b1b2db-ac1b-462b-a082-85020577ba01
 SEQUENCE:0
-DTSTAMP:20261221T233956Z
+DTSTAMP:20261222T041638Z
 DTSTART:20261225T030000Z
 DTEND:20261225T040000Z
-SUMMARY:Special Class - 60 minute — Cassandra S — 12 spots
+SUMMARY:Special Class - 60 minute — Cassandra S — 9 spots
 LOCATION:YogaSix Edgewater
 DESCRIPTION:Notes: FREE Late Night Holiday Sound Bath\nCapacity: 30\nWaitl
  ist: 0\nBook: https://members.yogasix.com/book/yogasix-edgewater/cr_101702
@@ -18,9 +18,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_101702
  826
 END:VEVENT
 BEGIN:VEVENT
-UID:9db0dd9f-dc45-418a-a004-fc3d993f5f17
+UID:45f06667-9396-487d-98d7-efc20bbad239
 SEQUENCE:0
-DTSTAMP:20261221T233956Z
+DTSTAMP:20261222T041638Z
 DTSTART:20270109T020000Z
 DTEND:20270109T033000Z
 SUMMARY:Workshop 90 (Free for Members) — Kelsey S — 30 spots
@@ -31,9 +31,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_104853
  463
 END:VEVENT
 BEGIN:VEVENT
-UID:b2335026-ddfb-446c-880e-4b1a362e4314
+UID:1765f233-65a8-43a2-b643-8ba0d25e43e6
 SEQUENCE:0
-DTSTAMP:20261221T233956Z
+DTSTAMP:20261222T041638Z
 DTSTART:20270109T020000Z
 DTEND:20270109T033000Z
 SUMMARY:Workshop - 90 min ($45) — Kelsey  S. — 40 spots
@@ -44,9 +44,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_104853
  465
 END:VEVENT
 BEGIN:VEVENT
-UID:aaead26c-117c-45c4-bb9f-eb0d81bf60fc
+UID:5c32cbe8-b09c-454d-8b15-a6225d61caf0
 SEQUENCE:0
-DTSTAMP:20261221T233956Z
+DTSTAMP:20261222T041638Z
 DTSTART:20270111T130000Z
 DTEND:20270111T140000Z
 SUMMARY:Workshop - 60 min ($100) — Jane K — 14 spots
