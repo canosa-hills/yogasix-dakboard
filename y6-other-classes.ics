@@ -4,35 +4,35 @@ PRODID:-//sebbo.net//ical-generator//EN
 NAME:YogaSix Edgewater — Other
 X-WR-CALNAME:YogaSix Edgewater — Other
 BEGIN:VEVENT
-UID:34cd9c6b-bb9a-4d84-b9c4-8183d316904d
+UID:c09c5826-94a1-4b09-942b-5b12bcc7c637
 SEQUENCE:0
-DTSTAMP:20261222T175435Z
+DTSTAMP:20261222T182122Z
 DTSTART:20261222T230000Z
 DTEND:20261223T000000Z
 SUMMARY:Y6 Core — Cassandra S — 21 spots
 LOCATION:YogaSix Edgewater
-DESCRIPTION:Notes: Heated Mat Pilates Class\nCapacity: 30\nWaitlist: 0\nBo
- ok: https://members.yogasix.com/book/yogasix-edgewater/cr_90614985
+DESCRIPTION:Notes: Burn-Pilates Inspired\nCapacity: 30\nWaitlist: 0\nBook:
+  https://members.yogasix.com/book/yogasix-edgewater/cr_90614985
 URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_906149
  85
 END:VEVENT
 BEGIN:VEVENT
-UID:9ac53449-7642-4364-8e65-0d1931be8a2e
+UID:e0ec1d8b-40f6-4a16-b3ed-164d6ca40797
 SEQUENCE:0
-DTSTAMP:20261222T175435Z
+DTSTAMP:20261222T182122Z
 DTSTART:20261229T230000Z
 DTEND:20261230T000000Z
 SUMMARY:Y6 Core — Cassandra S — 29 spots
 LOCATION:YogaSix Edgewater
-DESCRIPTION:Notes: Heated Mat Pilates\nCapacity: 30\nWaitlist: 0\nBook: ht
- tps://members.yogasix.com/book/yogasix-edgewater/cr_90614986
+DESCRIPTION:Notes: Burn-Pilates Inspired\nCapacity: 30\nWaitlist: 0\nBook:
+  https://members.yogasix.com/book/yogasix-edgewater/cr_90614986
 URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_906149
  86
 END:VEVENT
 BEGIN:VEVENT
-UID:382c40c5-1e6a-481b-be2d-ad394bf8aaf6
+UID:d4bf2f7a-230e-4f18-b10f-e20123a791ea
 SEQUENCE:0
-DTSTAMP:20261222T175435Z
+DTSTAMP:20261222T182122Z
 DTSTART:20270101T173000Z
 DTEND:20270101T183000Z
 SUMMARY:Open House — Kelsey S — 26 spots
@@ -43,9 +43,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_104841
  574
 END:VEVENT
 BEGIN:VEVENT
-UID:8ad2d1d1-c915-4b0e-97f6-396ce1105072
+UID:ce72c7f4-56c7-4345-96b8-e67d5e920f7d
 SEQUENCE:0
-DTSTAMP:20261222T175435Z
+DTSTAMP:20261222T182122Z
 DTSTART:20270101T190000Z
 DTEND:20270101T200000Z
 SUMMARY:Open House — Kelsey S — 29 spots
@@ -56,9 +56,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_104841
  679
 END:VEVENT
 BEGIN:VEVENT
-UID:7db4e256-e05a-4799-8996-1126931585d6
+UID:a436d44c-622c-4196-a3ec-df3322ab60f5
 SEQUENCE:0
-DTSTAMP:20261222T175435Z
+DTSTAMP:20261222T182122Z
 DTSTART:20270102T013000Z
 DTEND:20270102T023000Z
 SUMMARY:Open House — Cassandra S — 30 spots
@@ -70,9 +70,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_104842
  226
 END:VEVENT
 BEGIN:VEVENT
-UID:a12ec72b-475d-4207-966a-7bad099a95b3
+UID:8b6b252e-04be-4c32-b80f-e8d20a99ce49
 SEQUENCE:0
-DTSTAMP:20261222T175435Z
+DTSTAMP:20261222T182122Z
 DTSTART:20270107T020000Z
 DTEND:20270107T030000Z
 SUMMARY:Open House — Mariah J. — 30 spots
@@ -83,9 +83,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_104842
  485
 END:VEVENT
 BEGIN:VEVENT
-UID:5cf27b44-1f7c-4240-a78a-cc48f88691cb
+UID:b41f5e6c-ba35-4809-b28e-e8d204d59b29
 SEQUENCE:0
-DTSTAMP:20261222T175435Z
+DTSTAMP:20261222T182122Z
 DTSTART:20270107T190000Z
 DTEND:20270107T200000Z
 SUMMARY:Y6 Core — Anna A — 30 spots
@@ -96,9 +96,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_101897
  197
 END:VEVENT
 BEGIN:VEVENT
-UID:cfb5fab0-2a55-4d05-b2fb-0bd9a1ae6239
+UID:20045955-1b76-4dcc-9ac6-c8816aa32a7d
 SEQUENCE:0
-DTSTAMP:20261222T175435Z
+DTSTAMP:20261222T182122Z
 DTSTART:20270109T190000Z
 DTEND:20270109T200000Z
 SUMMARY:Open House — Cassandra S — 29 spots
@@ -109,30 +109,16 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_104849
  502
 END:VEVENT
 BEGIN:VEVENT
-UID:43ccbf33-3fa6-4fb5-ac08-ba394dd01857
+UID:05d8688a-8572-4cda-894d-63164c3280a5
 SEQUENCE:0
-DTSTAMP:20261222T175435Z
+DTSTAMP:20261222T182122Z
 DTSTART:20270112T020000Z
 DTEND:20270112T030000Z
 SUMMARY:Open House — Kelsey S — 29 spots
 LOCATION:YogaSix Edgewater
-DESCRIPTION:Notes: FREE Slow Flow! Chakra Series: Root\nCapacity: 31\nWait
- list: 0\nBook: https://members.yogasix.com/book/yogasix-edgewater/cr_10484
- 2602
+DESCRIPTION:Notes: FREE! Slow Flow\nCapacity: 31\nWaitlist: 0\nBook: https
+ ://members.yogasix.com/book/yogasix-edgewater/cr_104842602
 URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_104842
  602
-END:VEVENT
-BEGIN:VEVENT
-UID:1903e95a-0890-43c5-bc25-89763467498f
-SEQUENCE:0
-DTSTAMP:20261222T175435Z
-DTSTART:20270114T190000Z
-DTEND:20270114T200000Z
-SUMMARY:Y6 Core — Anna A — 30 spots
-LOCATION:YogaSix Edgewater
-DESCRIPTION:Notes: Burn-Pilates Inspired\nCapacity: 30\nWaitlist: 0\nBook:
-  https://members.yogasix.com/book/yogasix-edgewater/cr_101897198
-URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_101897
- 198
 END:VEVENT
 END:VCALENDAR
