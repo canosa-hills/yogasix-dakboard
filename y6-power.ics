@@ -4,12 +4,12 @@ PRODID:-//sebbo.net//ical-generator//EN
 NAME:YogaSix Edgewater — Power
 X-WR-CALNAME:YogaSix Edgewater — Power
 BEGIN:VEVENT
-UID:50967aab-7e7a-4ac1-9a48-458978b5abb2
+UID:7bc0ef9e-4d17-4e6b-9fdc-369f7e3b0cf0
 SEQUENCE:0
-DTSTAMP:20261223T174813Z
+DTSTAMP:20261223T221720Z
 DTSTART:20261223T190000Z
 DTEND:20261223T200000Z
-SUMMARY:Y6 Power Flow — Scotty G — 22 spots
+SUMMARY:Y6 Power Flow — Scotty G — 20 spots
 LOCATION:YogaSix Edgewater
 DESCRIPTION:Capacity: 30\nWaitlist: 0\nBook: https://members.yogasix.com/b
  ook/yogasix-edgewater/cr_90615807
@@ -17,12 +17,12 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_906158
  07
 END:VEVENT
 BEGIN:VEVENT
-UID:f15f1829-0e1d-4a38-8b7f-ea96ebe60101
+UID:f1483801-a9e9-4bd2-8c08-fb3f60ded5c9
 SEQUENCE:0
-DTSTAMP:20261223T174813Z
+DTSTAMP:20261223T221720Z
 DTSTART:20261224T160000Z
 DTEND:20261224T170000Z
-SUMMARY:Y6 Power Flow — Scotty G — 21 spots
+SUMMARY:Y6 Power Flow — Scotty G — 20 spots
 LOCATION:YogaSix Edgewater
 DESCRIPTION:Capacity: 30\nWaitlist: 0\nBook: https://members.yogasix.com/b
  ook/yogasix-edgewater/cr_100675664
@@ -30,12 +30,12 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_100675
  664
 END:VEVENT
 BEGIN:VEVENT
-UID:341ced2b-e89d-449b-af57-4fe31a09c306
+UID:63b479b9-ca16-4f39-890d-0a61c373f5c1
 SEQUENCE:0
-DTSTAMP:20261223T174813Z
+DTSTAMP:20261223T221720Z
 DTSTART:20261227T173000Z
 DTEND:20261227T183000Z
-SUMMARY:Y6 Power Flow — Kelsey S — 9 spots
+SUMMARY:Y6 Power Flow — Kelsey S — 7 spots
 LOCATION:YogaSix Edgewater
 DESCRIPTION:Notes: 75 Min Intermediate Power Flow\nCapacity: 30\nWaitlist:
   0\nBook: https://members.yogasix.com/book/yogasix-edgewater/cr_90336333
@@ -43,12 +43,12 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_903363
  33
 END:VEVENT
 BEGIN:VEVENT
-UID:4d8b119f-273e-4534-8d0f-838dac9622ae
+UID:e03326da-7cba-483f-9839-86147ea61dc7
 SEQUENCE:0
-DTSTAMP:20261223T174813Z
+DTSTAMP:20261223T221720Z
 DTSTART:20261228T230000Z
 DTEND:20261229T000000Z
-SUMMARY:Y6 Power Flow — Jane K — 28 spots
+SUMMARY:Y6 Power Flow — Jane K — 27 spots
 LOCATION:YogaSix Edgewater
 DESCRIPTION:Capacity: 30\nWaitlist: 0\nBook: https://members.yogasix.com/b
  ook/yogasix-edgewater/cr_90382067
@@ -56,9 +56,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_903820
  67
 END:VEVENT
 BEGIN:VEVENT
-UID:199f5719-21aa-4ca0-8c4a-2bff681a8d7d
+UID:afacfe4f-0491-4b99-ad9c-36e154b57a33
 SEQUENCE:0
-DTSTAMP:20261223T174813Z
+DTSTAMP:20261223T221720Z
 DTSTART:20261229T130000Z
 DTEND:20261229T140000Z
 SUMMARY:Y6 Power Flow — Jane K — 29 spots
@@ -69,12 +69,12 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_906145
  07
 END:VEVENT
 BEGIN:VEVENT
-UID:17093f16-071c-40cc-b7eb-430b563d7153
+UID:e181bafb-3313-4faf-befc-db085731ce83
 SEQUENCE:0
-DTSTAMP:20261223T174813Z
+DTSTAMP:20261223T221720Z
 DTSTART:20261230T190000Z
 DTEND:20261230T200000Z
-SUMMARY:Y6 Power Flow — Scotty G — 28 spots
+SUMMARY:Y6 Power Flow — Anthony C — 28 spots
 LOCATION:YogaSix Edgewater
 DESCRIPTION:Capacity: 30\nWaitlist: 0\nBook: https://members.yogasix.com/b
  ook/yogasix-edgewater/cr_90615808
@@ -82,12 +82,12 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_906158
  08
 END:VEVENT
 BEGIN:VEVENT
-UID:dbf514e4-e378-4ca6-ba5c-d2f371da4291
+UID:1686f8b6-451c-49f2-b7e6-48cf233d865e
 SEQUENCE:0
-DTSTAMP:20261223T174813Z
+DTSTAMP:20261223T221720Z
 DTSTART:20261231T160000Z
 DTEND:20261231T170000Z
-SUMMARY:Y6 Power Flow — Jane K — 28 spots
+SUMMARY:Y6 Power Flow — Jane K — 27 spots
 LOCATION:YogaSix Edgewater
 DESCRIPTION:Capacity: 30\nWaitlist: 0\nBook: https://members.yogasix.com/b
  ook/yogasix-edgewater/cr_101296901
@@ -95,9 +95,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_101296
  901
 END:VEVENT
 BEGIN:VEVENT
-UID:6226b09a-0431-4984-ae4b-e3742e9d8390
+UID:4ff58f0f-8b88-43c7-9f48-5d1401c2a6a3
 SEQUENCE:0
-DTSTAMP:20261223T174813Z
+DTSTAMP:20261223T221720Z
 DTSTART:20270102T143000Z
 DTEND:20270102T153000Z
 SUMMARY:Y6 Power Flow — Asia W — 30 spots
@@ -108,9 +108,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_100462
  372
 END:VEVENT
 BEGIN:VEVENT
-UID:e29ed00c-d856-488a-8526-67c5fb809fb8
+UID:b1d63ae8-09d0-40a1-a2b0-1d21043564d8
 SEQUENCE:0
-DTSTAMP:20261223T174813Z
+DTSTAMP:20261223T221720Z
 DTSTART:20270103T173000Z
 DTEND:20270103T183000Z
 SUMMARY:Y6 Power Flow — Kelsey S — 26 spots
@@ -121,9 +121,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_100462
  670
 END:VEVENT
 BEGIN:VEVENT
-UID:407a19e9-da49-4835-af92-6434b7dd90f2
+UID:e8245ec2-6f8d-4da3-856a-f189a0d032de
 SEQUENCE:0
-DTSTAMP:20261223T174813Z
+DTSTAMP:20261223T221720Z
 DTSTART:20270104T230000Z
 DTEND:20270105T000000Z
 SUMMARY:Y6 Power Flow — Jane K — 30 spots
@@ -134,9 +134,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_100463
  178
 END:VEVENT
 BEGIN:VEVENT
-UID:11bdfc95-7c1d-4d51-a648-522a4294fef0
+UID:27c5cff2-0f06-4a00-9db9-7677749d4cc6
 SEQUENCE:0
-DTSTAMP:20261223T174813Z
+DTSTAMP:20261223T221720Z
 DTSTART:20270105T130000Z
 DTEND:20270105T140000Z
 SUMMARY:Y6 Power Flow — Jane K — 30 spots
@@ -147,36 +147,35 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_100463
  371
 END:VEVENT
 BEGIN:VEVENT
-UID:c2551fed-f06c-4394-8f84-c1e9e30bdb5f
+UID:fc54d4a7-e82e-4674-8efb-6e3524137ec9
 SEQUENCE:0
-DTSTAMP:20261223T174813Z
+DTSTAMP:20261223T221720Z
 DTSTART:20270106T003000Z
 DTEND:20270106T013000Z
 SUMMARY:Y6 Power Flow — Cassandra S — 30 spots
 LOCATION:YogaSix Edgewater
-DESCRIPTION:Notes: 7 Door Ways- Connect Deeply\nCapacity: 30\nWaitlist: 0\
- nBook: https://members.yogasix.com/book/yogasix-edgewater/cr_100463752
+DESCRIPTION:Capacity: 30\nWaitlist: 0\nBook: https://members.yogasix.com/b
+ ook/yogasix-edgewater/cr_100463752
 URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_100463
  752
 END:VEVENT
 BEGIN:VEVENT
-UID:25f5036e-6bf7-4b36-9173-f3a0d5db1f52
+UID:11cc9a3e-25f4-4f10-94f7-289add560ecb
 SEQUENCE:0
-DTSTAMP:20261223T174813Z
+DTSTAMP:20261223T221720Z
 DTSTART:20270106T190000Z
 DTEND:20270106T200000Z
-SUMMARY:Y6 Power Flow — Cassandra S — 30 spots
+SUMMARY:Y6 Power Flow — Anthony C — 30 spots
 LOCATION:YogaSix Edgewater
-DESCRIPTION:Notes: 7 Doorway- explore the edge of your practice\nCapacity:
-  30\nWaitlist: 0\nBook: https://members.yogasix.com/book/yogasix-edgewater
- /cr_101297593
+DESCRIPTION:Capacity: 30\nWaitlist: 0\nBook: https://members.yogasix.com/b
+ ook/yogasix-edgewater/cr_101297593
 URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_101297
  593
 END:VEVENT
 BEGIN:VEVENT
-UID:ac455461-6867-4a37-b944-7e110549b091
+UID:907add29-dcb5-4a2f-9ab0-b3fcf921ae41
 SEQUENCE:0
-DTSTAMP:20261223T174813Z
+DTSTAMP:20261223T221720Z
 DTSTART:20270107T130000Z
 DTEND:20270107T140000Z
 SUMMARY:Y6 Power Flow — Jane K — 30 spots
@@ -187,9 +186,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_101894
  119
 END:VEVENT
 BEGIN:VEVENT
-UID:ff2fa984-daa9-49d0-b1e1-c5e24aa988be
+UID:4ddda28d-0e95-4ec0-b44d-5659defdcda0
 SEQUENCE:0
-DTSTAMP:20261223T174813Z
+DTSTAMP:20261223T221720Z
 DTSTART:20270107T143000Z
 DTEND:20270107T153000Z
 SUMMARY:Y6 Power Flow — Amanda S — 30 spots
@@ -200,9 +199,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_101897
  018
 END:VEVENT
 BEGIN:VEVENT
-UID:e2c4fa15-1feb-4a2d-a367-df61299144ed
+UID:d6f89d44-76a0-4f61-8758-69d887929157
 SEQUENCE:0
-DTSTAMP:20261223T174813Z
+DTSTAMP:20261223T221720Z
 DTSTART:20270108T003000Z
 DTEND:20270108T013000Z
 SUMMARY:Y6 Power Flow — Christina G. — 29 spots
@@ -213,9 +212,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_101897
  368
 END:VEVENT
 BEGIN:VEVENT
-UID:c6b03298-d40d-47cc-98bf-d53a4f5af1b1
+UID:5b815329-bcea-444d-b52b-9d5dc33d7e26
 SEQUENCE:0
-DTSTAMP:20261223T174813Z
+DTSTAMP:20261223T221720Z
 DTSTART:20270109T003000Z
 DTEND:20270109T013000Z
 SUMMARY:Y6 Power Flow — Kelsey S — 30 spots
@@ -226,9 +225,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_101899
  054
 END:VEVENT
 BEGIN:VEVENT
-UID:51074075-3362-4563-b87b-d5269ce49039
+UID:5cb3a2f7-6ca4-4d08-9979-56e36d129c6a
 SEQUENCE:0
-DTSTAMP:20261223T174813Z
+DTSTAMP:20261223T221720Z
 DTSTART:20270109T143000Z
 DTEND:20270109T153000Z
 SUMMARY:Y6 Power Flow — Asia W — 30 spots
@@ -239,12 +238,12 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_100462
  373
 END:VEVENT
 BEGIN:VEVENT
-UID:cbb8f838-8982-4489-afb6-ef4872267330
+UID:538ce20a-7492-4897-8211-3273aec3d251
 SEQUENCE:0
-DTSTAMP:20261223T174813Z
+DTSTAMP:20261223T221720Z
 DTSTART:20270110T173000Z
 DTEND:20270110T183000Z
-SUMMARY:Y6 Power Flow — Kelsey S — 28 spots
+SUMMARY:Y6 Power Flow — Kelsey S — 27 spots
 LOCATION:YogaSix Edgewater
 DESCRIPTION:Notes: 75 Min Intermediate Power Flow\nCapacity: 30\nWaitlist:
   0\nBook: https://members.yogasix.com/book/yogasix-edgewater/cr_100462671
@@ -252,9 +251,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_100462
  671
 END:VEVENT
 BEGIN:VEVENT
-UID:adbca625-1b3b-49a5-9499-455a6d137780
+UID:9dd00723-1a51-4b17-bae7-3c78d99dce7d
 SEQUENCE:0
-DTSTAMP:20261223T174813Z
+DTSTAMP:20261223T221720Z
 DTSTART:20270111T230000Z
 DTEND:20270112T000000Z
 SUMMARY:Y6 Power Flow — Jane K — 30 spots
@@ -265,9 +264,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_100463
  179
 END:VEVENT
 BEGIN:VEVENT
-UID:a4c53390-50a1-4185-b11d-6ec06efd5917
+UID:e81906dd-813c-44e0-bc1f-bc717616b242
 SEQUENCE:0
-DTSTAMP:20261223T174813Z
+DTSTAMP:20261223T221720Z
 DTSTART:20270112T130000Z
 DTEND:20270112T140000Z
 SUMMARY:Y6 Power Flow — Jane K — 30 spots
@@ -278,200 +277,29 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_100463
  372
 END:VEVENT
 BEGIN:VEVENT
-UID:add1ae1f-1fd6-4178-a90a-cc747538ea3a
+UID:d946102b-c90e-45e9-9e83-34dd38fa296e
 SEQUENCE:0
-DTSTAMP:20261223T174813Z
+DTSTAMP:20261223T221720Z
 DTSTART:20270113T003000Z
 DTEND:20270113T013000Z
 SUMMARY:Y6 Power Flow — Cassandra S — 30 spots
 LOCATION:YogaSix Edgewater
-DESCRIPTION:Notes: 7 Door Ways- Connect Deeply\nCapacity: 30\nWaitlist: 0\
- nBook: https://members.yogasix.com/book/yogasix-edgewater/cr_100463753
+DESCRIPTION:Capacity: 30\nWaitlist: 0\nBook: https://members.yogasix.com/b
+ ook/yogasix-edgewater/cr_100463753
 URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_100463
  753
 END:VEVENT
 BEGIN:VEVENT
-UID:fb647c35-3b9d-40b7-955a-0f66fc4998b9
+UID:58d2c1d9-cb33-43c8-bc80-4a7abc043a23
 SEQUENCE:0
-DTSTAMP:20261223T174813Z
+DTSTAMP:20261223T221720Z
 DTSTART:20270113T190000Z
 DTEND:20270113T200000Z
-SUMMARY:Y6 Power Flow — Cassandra S — 29 spots
+SUMMARY:Y6 Power Flow — Anthony C — 29 spots
 LOCATION:YogaSix Edgewater
-DESCRIPTION:Notes: 7 Doorway- explore the edge of your practice\nCapacity:
-  30\nWaitlist: 0\nBook: https://members.yogasix.com/book/yogasix-edgewater
- /cr_101297594
+DESCRIPTION:Capacity: 30\nWaitlist: 0\nBook: https://members.yogasix.com/b
+ ook/yogasix-edgewater/cr_101297594
 URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_101297
  594
-END:VEVENT
-BEGIN:VEVENT
-UID:a42fc38c-7fe5-416f-8e74-e3cea6f76100
-SEQUENCE:0
-DTSTAMP:20261223T174813Z
-DTSTART:20270114T130000Z
-DTEND:20270114T140000Z
-SUMMARY:Y6 Power Flow — Jane K — 30 spots
-LOCATION:YogaSix Edgewater
-DESCRIPTION:Capacity: 30\nWaitlist: 0\nBook: https://members.yogasix.com/b
- ook/yogasix-edgewater/cr_101894124
-URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_101894
- 124
-END:VEVENT
-BEGIN:VEVENT
-UID:05054fa3-00c8-408e-90e9-1402f2481b11
-SEQUENCE:0
-DTSTAMP:20261223T174813Z
-DTSTART:20270114T143000Z
-DTEND:20270114T153000Z
-SUMMARY:Y6 Power Flow — Amanda S — 30 spots
-LOCATION:YogaSix Edgewater
-DESCRIPTION:Capacity: 30\nWaitlist: 0\nBook: https://members.yogasix.com/b
- ook/yogasix-edgewater/cr_101897019
-URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_101897
- 019
-END:VEVENT
-BEGIN:VEVENT
-UID:3079ab12-8228-47f1-bb94-c458f5318a59
-SEQUENCE:0
-DTSTAMP:20261223T174813Z
-DTSTART:20270115T003000Z
-DTEND:20270115T013000Z
-SUMMARY:Y6 Power Flow — Christina G. — 30 spots
-LOCATION:YogaSix Edgewater
-DESCRIPTION:Capacity: 30\nWaitlist: 0\nBook: https://members.yogasix.com/b
- ook/yogasix-edgewater/cr_101897369
-URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_101897
- 369
-END:VEVENT
-BEGIN:VEVENT
-UID:158536f8-d038-4e9a-99fd-aa059c12f4a7
-SEQUENCE:0
-DTSTAMP:20261223T174813Z
-DTSTART:20270116T003000Z
-DTEND:20270116T013000Z
-SUMMARY:Y6 Power Flow — Kelsey S — 30 spots
-LOCATION:YogaSix Edgewater
-DESCRIPTION:Capacity: 30\nWaitlist: 0\nBook: https://members.yogasix.com/b
- ook/yogasix-edgewater/cr_101899055
-URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_101899
- 055
-END:VEVENT
-BEGIN:VEVENT
-UID:c2639143-c440-4a6b-bffa-f0f445484cb1
-SEQUENCE:0
-DTSTAMP:20261223T174813Z
-DTSTART:20270116T143000Z
-DTEND:20270116T153000Z
-SUMMARY:Y6 Power Flow — Asia W — 30 spots
-LOCATION:YogaSix Edgewater
-DESCRIPTION:Capacity: 30\nWaitlist: 0\nBook: https://members.yogasix.com/b
- ook/yogasix-edgewater/cr_100462374
-URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_100462
- 374
-END:VEVENT
-BEGIN:VEVENT
-UID:655ea57b-36aa-454c-a510-b193478b3cf6
-SEQUENCE:0
-DTSTAMP:20261223T174813Z
-DTSTART:20270117T173000Z
-DTEND:20270117T183000Z
-SUMMARY:Y6 Power Flow — Kelsey S — 29 spots
-LOCATION:YogaSix Edgewater
-DESCRIPTION:Notes: 75 Min Intermediate Power Flow\nCapacity: 30\nWaitlist:
-  0\nBook: https://members.yogasix.com/book/yogasix-edgewater/cr_100462672
-URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_100462
- 672
-END:VEVENT
-BEGIN:VEVENT
-UID:5524199e-4ee5-474d-a223-5b93a0082415
-SEQUENCE:0
-DTSTAMP:20261223T174813Z
-DTSTART:20270118T230000Z
-DTEND:20270119T000000Z
-SUMMARY:Y6 Power Flow — Jane K — 30 spots
-LOCATION:YogaSix Edgewater
-DESCRIPTION:Capacity: 30\nWaitlist: 0\nBook: https://members.yogasix.com/b
- ook/yogasix-edgewater/cr_100463180
-URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_100463
- 180
-END:VEVENT
-BEGIN:VEVENT
-UID:0db29c61-22c9-42fa-bf20-fa4c147c3c3c
-SEQUENCE:0
-DTSTAMP:20261223T174813Z
-DTSTART:20270119T130000Z
-DTEND:20270119T140000Z
-SUMMARY:Y6 Power Flow — Jane K — 30 spots
-LOCATION:YogaSix Edgewater
-DESCRIPTION:Capacity: 30\nWaitlist: 0\nBook: https://members.yogasix.com/b
- ook/yogasix-edgewater/cr_100463373
-URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_100463
- 373
-END:VEVENT
-BEGIN:VEVENT
-UID:430ee3a7-49a1-4666-acc3-8d8c2030d184
-SEQUENCE:0
-DTSTAMP:20261223T174813Z
-DTSTART:20270120T003000Z
-DTEND:20270120T013000Z
-SUMMARY:Y6 Power Flow — Cassandra S — 30 spots
-LOCATION:YogaSix Edgewater
-DESCRIPTION:Notes: 7 Door Ways- Connect Deeply\nCapacity: 30\nWaitlist: 0\
- nBook: https://members.yogasix.com/book/yogasix-edgewater/cr_100463754
-URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_100463
- 754
-END:VEVENT
-BEGIN:VEVENT
-UID:f0f35086-4da0-4bc0-84eb-d2780bcc5ff0
-SEQUENCE:0
-DTSTAMP:20261223T174813Z
-DTSTART:20270120T190000Z
-DTEND:20270120T200000Z
-SUMMARY:Y6 Power Flow — Cassandra S — 30 spots
-LOCATION:YogaSix Edgewater
-DESCRIPTION:Notes: 7 Doorway- explore the edge of your practice\nCapacity:
-  30\nWaitlist: 0\nBook: https://members.yogasix.com/book/yogasix-edgewater
- /cr_101297595
-URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_101297
- 595
-END:VEVENT
-BEGIN:VEVENT
-UID:87b7ee92-b457-4e02-8db2-3e865baa6ea8
-SEQUENCE:0
-DTSTAMP:20261223T174813Z
-DTSTART:20270121T130000Z
-DTEND:20270121T140000Z
-SUMMARY:Y6 Power Flow — Jane K — 30 spots
-LOCATION:YogaSix Edgewater
-DESCRIPTION:Capacity: 30\nWaitlist: 0\nBook: https://members.yogasix.com/b
- ook/yogasix-edgewater/cr_101894128
-URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_101894
- 128
-END:VEVENT
-BEGIN:VEVENT
-UID:4f9bfc5c-7641-45a5-9d13-e2cad7608b9d
-SEQUENCE:0
-DTSTAMP:20261223T174813Z
-DTSTART:20270121T143000Z
-DTEND:20270121T153000Z
-SUMMARY:Y6 Power Flow — Scotty G — 30 spots
-LOCATION:YogaSix Edgewater
-DESCRIPTION:Capacity: 30\nWaitlist: 0\nBook: https://members.yogasix.com/b
- ook/yogasix-edgewater/cr_101897020
-URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_101897
- 020
-END:VEVENT
-BEGIN:VEVENT
-UID:63afea51-b097-4394-be84-17f1135b3602
-SEQUENCE:0
-DTSTAMP:20261223T174813Z
-DTSTART:20270122T003000Z
-DTEND:20270122T013000Z
-SUMMARY:Y6 Power Flow — Christina G. — 30 spots
-LOCATION:YogaSix Edgewater
-DESCRIPTION:Capacity: 30\nWaitlist: 0\nBook: https://members.yogasix.com/b
- ook/yogasix-edgewater/cr_101897370
-URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_101897
- 370
 END:VEVENT
 END:VCALENDAR

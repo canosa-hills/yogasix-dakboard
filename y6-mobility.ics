@@ -4,12 +4,12 @@ PRODID:-//sebbo.net//ical-generator//EN
 NAME:YogaSix Edgewater — Mobility
 X-WR-CALNAME:YogaSix Edgewater — Mobility
 BEGIN:VEVENT
-UID:a710b9c6-e565-4af5-bfe8-ce84b629cedb
+UID:9a430395-149a-4c34-a47c-f8f1792e9118
 SEQUENCE:0
-DTSTAMP:20261223T174813Z
+DTSTAMP:20261223T221720Z
 DTSTART:20261228T003000Z
 DTEND:20261228T013000Z
-SUMMARY:Y6 Mobility — Jessie L — 26 spots
+SUMMARY:Y6 Mobility — Jessie L — 25 spots
 LOCATION:YogaSix Edgewater
 DESCRIPTION:Capacity: 30\nWaitlist: 0\nBook: https://members.yogasix.com/b
  ook/yogasix-edgewater/cr_90336525
@@ -17,9 +17,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_903365
  25
 END:VEVENT
 BEGIN:VEVENT
-UID:a7ddf01a-aa28-4024-ab21-33bd52986f9d
+UID:26a7fd8f-8f85-429a-bde8-18a25f4366a3
 SEQUENCE:0
-DTSTAMP:20261223T174813Z
+DTSTAMP:20261223T221720Z
 DTSTART:20261229T190000Z
 DTEND:20261229T200000Z
 SUMMARY:Y6 Mobility — Jessie L — 28 spots
@@ -30,9 +30,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_906147
  24
 END:VEVENT
 BEGIN:VEVENT
-UID:e2d99b48-2d26-4d7c-9f1e-8ba21f7a3c29
+UID:ffbc0d38-e3d3-4bfe-8f7c-dc0d71deaf04
 SEQUENCE:0
-DTSTAMP:20261223T174813Z
+DTSTAMP:20261223T221720Z
 DTSTART:20270104T003000Z
 DTEND:20270104T013000Z
 SUMMARY:Y6 Mobility — Jessie L — 30 spots
@@ -43,9 +43,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_100462
  900
 END:VEVENT
 BEGIN:VEVENT
-UID:96d3e331-4858-4cc0-b4d3-ed19bfb5779c
+UID:9472cd06-cac7-4c30-ae9a-5ebd0f1904a5
 SEQUENCE:0
-DTSTAMP:20261223T174813Z
+DTSTAMP:20261223T221720Z
 DTSTART:20270105T190000Z
 DTEND:20270105T200000Z
 SUMMARY:Y6 Mobility — Jessie L — 30 spots
@@ -56,9 +56,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_100463
  527
 END:VEVENT
 BEGIN:VEVENT
-UID:90c74714-feb9-4fa7-bbb7-b95a9cc33a6d
+UID:5c8c405e-3540-4c2b-af26-57edbde53ff1
 SEQUENCE:0
-DTSTAMP:20261223T174813Z
+DTSTAMP:20261223T221720Z
 DTSTART:20270111T003000Z
 DTEND:20270111T013000Z
 SUMMARY:Y6 Mobility — Jessie L — 30 spots
@@ -69,9 +69,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_100462
  901
 END:VEVENT
 BEGIN:VEVENT
-UID:9e1fc0a9-4808-4306-8d0f-d600718c40c7
+UID:65233532-1bca-40e9-804c-a447fde7227c
 SEQUENCE:0
-DTSTAMP:20261223T174813Z
+DTSTAMP:20261223T221720Z
 DTSTART:20270112T190000Z
 DTEND:20270112T200000Z
 SUMMARY:Y6 Mobility — Jessie L — 29 spots
@@ -80,31 +80,5 @@ DESCRIPTION:Capacity: 30\nWaitlist: 0\nBook: https://members.yogasix.com/b
  ook/yogasix-edgewater/cr_100463528
 URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_100463
  528
-END:VEVENT
-BEGIN:VEVENT
-UID:70538e7e-8b58-4bf7-bc3b-ab9a6957c336
-SEQUENCE:0
-DTSTAMP:20261223T174813Z
-DTSTART:20270118T003000Z
-DTEND:20270118T013000Z
-SUMMARY:Y6 Mobility — Jessie L — 30 spots
-LOCATION:YogaSix Edgewater
-DESCRIPTION:Capacity: 30\nWaitlist: 0\nBook: https://members.yogasix.com/b
- ook/yogasix-edgewater/cr_100462902
-URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_100462
- 902
-END:VEVENT
-BEGIN:VEVENT
-UID:9b32e151-7948-4de9-9604-5623766efb56
-SEQUENCE:0
-DTSTAMP:20261223T174813Z
-DTSTART:20270119T190000Z
-DTEND:20270119T200000Z
-SUMMARY:Y6 Mobility — Jessie L — 30 spots
-LOCATION:YogaSix Edgewater
-DESCRIPTION:Capacity: 30\nWaitlist: 0\nBook: https://members.yogasix.com/b
- ook/yogasix-edgewater/cr_100463529
-URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_100463
- 529
 END:VEVENT
 END:VCALENDAR
