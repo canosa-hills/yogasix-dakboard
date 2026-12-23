@@ -4,12 +4,12 @@ PRODID:-//sebbo.net//ical-generator//EN
 NAME:YogaSix Edgewater — Special Events / Workshops
 X-WR-CALNAME:YogaSix Edgewater — Special Events / Workshops
 BEGIN:VEVENT
-UID:705cf6f4-e658-4ad5-8d45-24d2a4379e24
+UID:8063831b-0670-443c-81fd-36ca84b54b7b
 SEQUENCE:0
-DTSTAMP:20261222T232729Z
+DTSTAMP:20261223T033339Z
 DTSTART:20261225T030000Z
 DTEND:20261225T040000Z
-SUMMARY:Special Class - 60 minute — Cassandra S — 7 spots
+SUMMARY:Special Class - 60 minute — Cassandra S — 6 spots
 LOCATION:YogaSix Edgewater
 DESCRIPTION:Notes: FREE Late Night Holiday Sound Bath\nCapacity: 30\nWaitl
  ist: 0\nBook: https://members.yogasix.com/book/yogasix-edgewater/cr_101702
@@ -18,9 +18,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_101702
  826
 END:VEVENT
 BEGIN:VEVENT
-UID:e22b80b8-62c6-4c85-b5cb-f777b53ecba4
+UID:2eaf3329-a462-4ab2-84fb-075cdef10e7e
 SEQUENCE:0
-DTSTAMP:20261222T232729Z
+DTSTAMP:20261223T033339Z
 DTSTART:20270109T020000Z
 DTEND:20270109T033000Z
 SUMMARY:Workshop 90 (Free for Members) — Kelsey S — 30 spots
@@ -31,9 +31,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_104853
  463
 END:VEVENT
 BEGIN:VEVENT
-UID:ff4394a7-e594-4ef9-91d9-ba42fe033bfa
+UID:6aad1a50-d4e0-4cbf-9d59-81ac1c6e90d7
 SEQUENCE:0
-DTSTAMP:20261222T232729Z
+DTSTAMP:20261223T033339Z
 DTSTART:20270109T020000Z
 DTEND:20270109T033000Z
 SUMMARY:Workshop - 90 min ($45) — Kelsey  S. — 40 spots
@@ -44,12 +44,12 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_104853
  465
 END:VEVENT
 BEGIN:VEVENT
-UID:11b04f3a-771a-40c0-9fcc-0dbf8e601f2c
+UID:27f15810-27ba-40d7-b03d-0edfdd11e5e5
 SEQUENCE:0
-DTSTAMP:20261222T232729Z
+DTSTAMP:20261223T033339Z
 DTSTART:20270111T130000Z
 DTEND:20270111T140000Z
-SUMMARY:Workshop - 60 min ($100) — Jane K — 13 spots
+SUMMARY:Workshop - 60 min ($100) — Jane K — 12 spots
 LOCATION:YogaSix Edgewater
 DESCRIPTION:Notes: TXT TO BOOK-6wks-Sculpt Boot Camp\nCapacity: 16\nBook: 
  https://members.yogasix.com/book/yogasix-edgewater/cr_105433028
