@@ -4,22 +4,9 @@ PRODID:-//sebbo.net//ical-generator//EN
 NAME:YogaSix Edgewater — Signature Hot
 X-WR-CALNAME:YogaSix Edgewater — Signature Hot
 BEGIN:VEVENT
-UID:b0549348-19a7-4794-913f-86283aec650f
+UID:0425ffc6-a4bf-4dc0-80a5-4f57fd99be8c
 SEQUENCE:0
-DTSTAMP:20261224T165039Z
-DTSTART:20261224T020000Z
-DTEND:20261224T030000Z
-SUMMARY:Y6 Signature Hot — Mariah J. — 22 spots
-LOCATION:YogaSix Edgewater
-DESCRIPTION:Notes: 75 min Candlelit Hot Evolved\nCapacity: 30\nWaitlist: 0
- \nBook: https://members.yogasix.com/book/yogasix-edgewater/cr_90616098
-URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_906160
- 98
-END:VEVENT
-BEGIN:VEVENT
-UID:130b7273-cc0f-46f1-908a-a49f707b6654
-SEQUENCE:0
-DTSTAMP:20261224T165039Z
+DTSTAMP:20261224T173710Z
 DTSTART:20261226T160000Z
 DTEND:20261226T170000Z
 SUMMARY:Y6 Signature Hot — Mariah J. — 21 spots
@@ -30,9 +17,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_903374
  14
 END:VEVENT
 BEGIN:VEVENT
-UID:d56c83ba-893c-4b0c-9fd1-12b815cb30e5
+UID:ef24bdde-a28f-4019-a9b6-bc902dad054c
 SEQUENCE:0
-DTSTAMP:20261224T165039Z
+DTSTAMP:20261224T173710Z
 DTSTART:20261228T190000Z
 DTEND:20261228T200000Z
 SUMMARY:Y6 Signature Hot — Scotty G — 25 spots
@@ -43,9 +30,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_903819
  24
 END:VEVENT
 BEGIN:VEVENT
-UID:805a1d3b-10cf-4623-b515-27c28874d3c5
+UID:871aae82-a0eb-4744-b49d-68dd18f9f2b1
 SEQUENCE:0
-DTSTAMP:20261224T165039Z
+DTSTAMP:20261224T173710Z
 DTSTART:20261230T003000Z
 DTEND:20261230T013000Z
 SUMMARY:Y6 Signature Hot — Bailey H — 30 spots
@@ -56,9 +43,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_906150
  50
 END:VEVENT
 BEGIN:VEVENT
-UID:bfd902c4-96c8-4643-94ff-2f9d78efbdf4
+UID:943a6b0d-a319-4e51-aa55-3dd71cc8e242
 SEQUENCE:0
-DTSTAMP:20261224T165039Z
+DTSTAMP:20261224T173710Z
 DTSTART:20261230T130000Z
 DTEND:20261230T140000Z
 SUMMARY:Y6 Signature Hot — Asia W — 29 spots
@@ -69,9 +56,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_906155
  79
 END:VEVENT
 BEGIN:VEVENT
-UID:1cae9f52-5818-4933-9616-fb74a0251856
+UID:e501c0df-e8c9-4d9d-aac3-b14ba2b55155
 SEQUENCE:0
-DTSTAMP:20261224T165039Z
+DTSTAMP:20261224T173710Z
 DTSTART:20261231T020000Z
 DTEND:20261231T030000Z
 SUMMARY:Y6 Signature Hot — Mariah J. — 29 spots
@@ -82,12 +69,12 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_906160
  99
 END:VEVENT
 BEGIN:VEVENT
-UID:51a5b96b-8cc8-41ef-aa62-7b83afec5af5
+UID:3ae0e829-4ba4-42e8-bd34-c219303175d3
 SEQUENCE:0
-DTSTAMP:20261224T165039Z
+DTSTAMP:20261224T173710Z
 DTSTART:20270102T160000Z
 DTEND:20270102T170000Z
-SUMMARY:Y6 Signature Hot — Mariah J. — 30 spots
+SUMMARY:Y6 Signature Hot — Scotty G — 30 spots
 LOCATION:YogaSix Edgewater
 DESCRIPTION:Notes: Candlelit Hot\nCapacity: 30\nWaitlist: 0\nBook: https:/
  /members.yogasix.com/book/yogasix-edgewater/cr_100462446
@@ -95,9 +82,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_100462
  446
 END:VEVENT
 BEGIN:VEVENT
-UID:bcd05974-f1e1-445a-8454-f023a0ca7092
+UID:125f1067-7f9b-4459-945f-c17ac28ec67b
 SEQUENCE:0
-DTSTAMP:20261224T165039Z
+DTSTAMP:20261224T173710Z
 DTSTART:20270104T190000Z
 DTEND:20270104T200000Z
 SUMMARY:Y6 Signature Hot — Scotty G — 30 spots
@@ -108,9 +95,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_100463
  099
 END:VEVENT
 BEGIN:VEVENT
-UID:f89fb24d-8db5-4b37-8f78-73c53c49b386
+UID:2b20b395-1741-405c-932f-3e910acb8798
 SEQUENCE:0
-DTSTAMP:20261224T165039Z
+DTSTAMP:20261224T173710Z
 DTSTART:20270106T130000Z
 DTEND:20270106T140000Z
 SUMMARY:Y6 Signature Hot — Asia W — 30 spots
@@ -121,9 +108,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_101297
  310
 END:VEVENT
 BEGIN:VEVENT
-UID:00784433-1eb3-4397-b0f9-da3d43dd053b
+UID:1ba3084d-b4ca-470d-9c1a-b14de618dac1
 SEQUENCE:0
-DTSTAMP:20261224T165039Z
+DTSTAMP:20261224T173710Z
 DTSTART:20270108T143000Z
 DTEND:20270108T153000Z
 SUMMARY:Y6 Signature Hot — Bailey H — 30 spots
@@ -134,9 +121,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_101898
  519
 END:VEVENT
 BEGIN:VEVENT
-UID:b1826060-5d70-496e-966d-0493a9f79812
+UID:d5c659e0-8ad5-4662-bbd1-b397d0261d08
 SEQUENCE:0
-DTSTAMP:20261224T165039Z
+DTSTAMP:20261224T173710Z
 DTSTART:20270109T160000Z
 DTEND:20270109T170000Z
 SUMMARY:Y6 Signature Hot — Mariah J. — 30 spots
@@ -147,9 +134,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_100462
  447
 END:VEVENT
 BEGIN:VEVENT
-UID:e769dbb6-f426-4bce-9101-c932bf58b169
+UID:c4986d5c-4aa6-4b10-8bb7-e63211c72c0d
 SEQUENCE:0
-DTSTAMP:20261224T165039Z
+DTSTAMP:20261224T173710Z
 DTSTART:20270111T190000Z
 DTEND:20270111T200000Z
 SUMMARY:Y6 Signature Hot — Scotty G — 29 spots
@@ -160,9 +147,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_100463
  100
 END:VEVENT
 BEGIN:VEVENT
-UID:496b8127-c1e7-4a11-8d61-bef08b48049d
+UID:8eb78ccd-06cc-411a-836d-a191d6481e50
 SEQUENCE:0
-DTSTAMP:20261224T165039Z
+DTSTAMP:20261224T173710Z
 DTSTART:20270113T130000Z
 DTEND:20270113T140000Z
 SUMMARY:Y6 Signature Hot — Asia W — 30 spots
@@ -173,9 +160,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_101297
  311
 END:VEVENT
 BEGIN:VEVENT
-UID:8b9c3597-f8ea-492e-8e9e-215eb9f625f4
+UID:1d2405be-473d-40ad-bb19-b96bf3d57f33
 SEQUENCE:0
-DTSTAMP:20261224T165039Z
+DTSTAMP:20261224T173710Z
 DTSTART:20270114T020000Z
 DTEND:20270114T030000Z
 SUMMARY:Y6 Signature Hot — Mariah J. — 30 spots
@@ -184,5 +171,83 @@ DESCRIPTION:Notes: 75 min Candlelit Hot Evolved\nCapacity: 30\nWaitlist: 0
  \nBook: https://members.yogasix.com/book/yogasix-edgewater/cr_101894075
 URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_101894
  075
+END:VEVENT
+BEGIN:VEVENT
+UID:4d8fad13-5986-4230-813c-1421ca4b52b1
+SEQUENCE:0
+DTSTAMP:20261224T173710Z
+DTSTART:20270115T143000Z
+DTEND:20270115T153000Z
+SUMMARY:Y6 Signature Hot — Bailey H — 30 spots
+LOCATION:YogaSix Edgewater
+DESCRIPTION:Capacity: 30\nWaitlist: 0\nBook: https://members.yogasix.com/b
+ ook/yogasix-edgewater/cr_101898520
+URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_101898
+ 520
+END:VEVENT
+BEGIN:VEVENT
+UID:d333fc65-de86-490c-bbcf-a7e7291b3b47
+SEQUENCE:0
+DTSTAMP:20261224T173710Z
+DTSTART:20270116T160000Z
+DTEND:20270116T170000Z
+SUMMARY:Y6 Signature Hot — Mariah J. — 30 spots
+LOCATION:YogaSix Edgewater
+DESCRIPTION:Notes: Candlelit Hot\nCapacity: 30\nWaitlist: 0\nBook: https:/
+ /members.yogasix.com/book/yogasix-edgewater/cr_100462448
+URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_100462
+ 448
+END:VEVENT
+BEGIN:VEVENT
+UID:18728584-bc82-45c6-b384-3cdeb752a6dc
+SEQUENCE:0
+DTSTAMP:20261224T173710Z
+DTSTART:20270118T190000Z
+DTEND:20270118T200000Z
+SUMMARY:Y6 Signature Hot — Scotty G — 29 spots
+LOCATION:YogaSix Edgewater
+DESCRIPTION:Notes: Hot Evolved\nCapacity: 30\nWaitlist: 0\nBook: https://m
+ embers.yogasix.com/book/yogasix-edgewater/cr_100463101
+URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_100463
+ 101
+END:VEVENT
+BEGIN:VEVENT
+UID:7f11c12a-43fd-40ba-896a-38a7ed2cf2e0
+SEQUENCE:0
+DTSTAMP:20261224T173710Z
+DTSTART:20270120T130000Z
+DTEND:20270120T140000Z
+SUMMARY:Y6 Signature Hot — Asia W — 30 spots
+LOCATION:YogaSix Edgewater
+DESCRIPTION:Capacity: 30\nWaitlist: 0\nBook: https://members.yogasix.com/b
+ ook/yogasix-edgewater/cr_101297312
+URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_101297
+ 312
+END:VEVENT
+BEGIN:VEVENT
+UID:135f7c05-a4db-4825-b5c5-003ac84bc280
+SEQUENCE:0
+DTSTAMP:20261224T173710Z
+DTSTART:20270121T020000Z
+DTEND:20270121T030000Z
+SUMMARY:Y6 Signature Hot — Mariah J. — 30 spots
+LOCATION:YogaSix Edgewater
+DESCRIPTION:Notes: 75 min Candlelit Hot Evolved\nCapacity: 30\nWaitlist: 0
+ \nBook: https://members.yogasix.com/book/yogasix-edgewater/cr_101894076
+URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_101894
+ 076
+END:VEVENT
+BEGIN:VEVENT
+UID:f45a1461-26f4-437e-a888-13e413b1cdfe
+SEQUENCE:0
+DTSTAMP:20261224T173710Z
+DTSTART:20270122T143000Z
+DTEND:20270122T153000Z
+SUMMARY:Y6 Signature Hot — Bailey H — 30 spots
+LOCATION:YogaSix Edgewater
+DESCRIPTION:Capacity: 30\nWaitlist: 0\nBook: https://members.yogasix.com/b
+ ook/yogasix-edgewater/cr_101898522
+URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_101898
+ 522
 END:VEVENT
 END:VCALENDAR
