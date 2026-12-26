@@ -4,22 +4,22 @@ PRODID:-//sebbo.net//ical-generator//EN
 NAME:YogaSix Edgewater — Other
 X-WR-CALNAME:YogaSix Edgewater — Other
 BEGIN:VEVENT
-UID:130b963d-f9a6-46c5-85da-8cd22cb45ef7
+UID:ef581c4b-2c68-4618-a7b6-a5eadd1afa64
 SEQUENCE:0
-DTSTAMP:20261226T144459Z
+DTSTAMP:20261226T164830Z
 DTSTART:20261229T230000Z
 DTEND:20261230T000000Z
 SUMMARY:Y6 Core — Cassandra S — 29 spots
 LOCATION:YogaSix Edgewater
-DESCRIPTION:Notes: Burn-Pilates Inspired\nCapacity: 30\nWaitlist: 0\nBook:
-  https://members.yogasix.com/book/yogasix-edgewater/cr_90614986
+DESCRIPTION:Notes: Heated Mat Pilates\nCapacity: 30\nWaitlist: 0\nBook: ht
+ tps://members.yogasix.com/book/yogasix-edgewater/cr_90614986
 URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_906149
  86
 END:VEVENT
 BEGIN:VEVENT
-UID:95da1a05-dcef-48d5-b0f4-f4aa3a7a13ee
+UID:3a6ec81b-441d-42f8-ae7d-3381cc7b20a1
 SEQUENCE:0
-DTSTAMP:20261226T144459Z
+DTSTAMP:20261226T164830Z
 DTSTART:20270101T173000Z
 DTEND:20270101T183000Z
 SUMMARY:Open House — Kelsey S — 25 spots
@@ -30,9 +30,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_104841
  574
 END:VEVENT
 BEGIN:VEVENT
-UID:aa73c291-886b-4533-851a-6e3557782676
+UID:c71bbe6a-e84f-41be-bee3-ba256c9e2c73
 SEQUENCE:0
-DTSTAMP:20261226T144459Z
+DTSTAMP:20261226T164830Z
 DTSTART:20270101T190000Z
 DTEND:20270101T200000Z
 SUMMARY:Open House — Kelsey S — 27 spots
@@ -43,9 +43,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_104841
  679
 END:VEVENT
 BEGIN:VEVENT
-UID:6cae27b9-7aa1-4423-8ba8-24841e019476
+UID:cf041499-5000-42af-a57b-0533bc2046da
 SEQUENCE:0
-DTSTAMP:20261226T144459Z
+DTSTAMP:20261226T164830Z
 DTSTART:20270102T013000Z
 DTEND:20270102T023000Z
 SUMMARY:Open House — Cassandra S — 30 spots
@@ -57,9 +57,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_104842
  226
 END:VEVENT
 BEGIN:VEVENT
-UID:269c3024-8a2c-4412-a97b-04c6196b2feb
+UID:568bdc09-63a2-4195-ad1a-788616aa6130
 SEQUENCE:0
-DTSTAMP:20261226T144459Z
+DTSTAMP:20261226T164830Z
 DTSTART:20270107T020000Z
 DTEND:20270107T030000Z
 SUMMARY:Open House — Mariah J. — 25 spots
@@ -70,22 +70,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_104842
  485
 END:VEVENT
 BEGIN:VEVENT
-UID:24714667-463d-46ff-b371-64a34d7b9ec8
+UID:356afd80-0d26-4578-b11e-a1d9a7ccafca
 SEQUENCE:0
-DTSTAMP:20261226T144459Z
-DTSTART:20270107T190000Z
-DTEND:20270107T200000Z
-SUMMARY:Y6 Core — Anna A — 30 spots
-LOCATION:YogaSix Edgewater
-DESCRIPTION:Notes: Burn-Pilates Inspired\nCapacity: 30\nWaitlist: 0\nBook:
-  https://members.yogasix.com/book/yogasix-edgewater/cr_101897197
-URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_101897
- 197
-END:VEVENT
-BEGIN:VEVENT
-UID:b844d82d-4512-4778-91bb-49503d09d15b
-SEQUENCE:0
-DTSTAMP:20261226T144459Z
+DTSTAMP:20261226T164830Z
 DTSTART:20270109T190000Z
 DTEND:20270109T200000Z
 SUMMARY:Open House — Cassandra S — 28 spots
@@ -96,16 +83,30 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_104849
  502
 END:VEVENT
 BEGIN:VEVENT
-UID:6bc96140-7909-44ee-91aa-d8193464892a
+UID:f2324712-177e-43a9-87d4-872ba1860f99
 SEQUENCE:0
-DTSTAMP:20261226T144459Z
+DTSTAMP:20261226T164830Z
 DTSTART:20270112T020000Z
 DTEND:20270112T030000Z
 SUMMARY:Open House — Kelsey S — 26 spots
 LOCATION:YogaSix Edgewater
-DESCRIPTION:Notes: FREE! Slow Flow\nCapacity: 31\nWaitlist: 0\nBook: https
- ://members.yogasix.com/book/yogasix-edgewater/cr_104842602
+DESCRIPTION:Notes: FREE Slow Flow! Chakra Series: Root\nCapacity: 31\nWait
+ list: 0\nBook: https://members.yogasix.com/book/yogasix-edgewater/cr_10484
+ 2602
 URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_104842
  602
+END:VEVENT
+BEGIN:VEVENT
+UID:e512849e-1a9e-4342-8ef9-4d44f21de0ce
+SEQUENCE:0
+DTSTAMP:20261226T164830Z
+DTSTART:20270123T173000Z
+DTEND:20270123T183000Z
+SUMMARY:Open House — Mariah J. — 29 spots
+LOCATION:YogaSix Edgewater
+DESCRIPTION:Notes: FREE! Sculpt and Flow\nCapacity: 31\nWaitlist: 0\nBook:
+  https://members.yogasix.com/book/yogasix-edgewater/cr_104842823
+URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_104842
+ 823
 END:VEVENT
 END:VCALENDAR
