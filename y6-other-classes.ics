@@ -4,12 +4,12 @@ PRODID:-//sebbo.net//ical-generator//EN
 NAME:YogaSix Edgewater — Other
 X-WR-CALNAME:YogaSix Edgewater — Other
 BEGIN:VEVENT
-UID:815f3a01-3799-4244-84fa-3f3de49627a0
+UID:f178b9dc-b492-42ce-ac08-4aaf803bdd95
 SEQUENCE:0
-DTSTAMP:20261229T005520Z
+DTSTAMP:20261229T075555Z
 DTSTART:20261229T230000Z
 DTEND:20261230T000000Z
-SUMMARY:Y6 Core — Cassandra S — 28 spots
+SUMMARY:Y6 Core — Cassandra S — 29 spots
 LOCATION:YogaSix Edgewater
 DESCRIPTION:Notes: Burn-Pilates Inspired\nCapacity: 30\nWaitlist: 0\nBook:
   https://members.yogasix.com/book/yogasix-edgewater/cr_90614986
@@ -17,12 +17,12 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_906149
  86
 END:VEVENT
 BEGIN:VEVENT
-UID:b77b911f-7cc3-49f6-9485-a8ecfc117ae4
+UID:a0990407-8c64-4ba5-8717-d0a082caeafe
 SEQUENCE:0
-DTSTAMP:20261229T005520Z
+DTSTAMP:20261229T075555Z
 DTSTART:20270101T173000Z
 DTEND:20270101T183000Z
-SUMMARY:Open House — Kelsey S — 21 spots
+SUMMARY:Open House — Kelsey S — 22 spots
 LOCATION:YogaSix Edgewater
 DESCRIPTION:Notes: FREE! Slow Flow\nCapacity: 31\nWaitlist: 0\nBook: https
  ://members.yogasix.com/book/yogasix-edgewater/cr_104841574
@@ -30,12 +30,12 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_104841
  574
 END:VEVENT
 BEGIN:VEVENT
-UID:bd5f28cd-4e54-4d1d-a14e-1f562e8f89e8
+UID:a5a10258-7aaa-4986-b611-e667f969b972
 SEQUENCE:0
-DTSTAMP:20261229T005520Z
+DTSTAMP:20261229T075555Z
 DTSTART:20270101T190000Z
 DTEND:20270101T200000Z
-SUMMARY:Open House — Kelsey S — 20 spots
+SUMMARY:Open House — Kelsey S — 18 spots
 LOCATION:YogaSix Edgewater
 DESCRIPTION:Notes: FREE! Power Flow\nCapacity: 31\nWaitlist: 0\nBook: http
  s://members.yogasix.com/book/yogasix-edgewater/cr_104841679
@@ -43,12 +43,12 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_104841
  679
 END:VEVENT
 BEGIN:VEVENT
-UID:2095e04d-707f-4174-9bb5-9e04a8143190
+UID:31105989-76eb-40a8-9090-d8300e8f17ab
 SEQUENCE:0
-DTSTAMP:20261229T005520Z
+DTSTAMP:20261229T075555Z
 DTSTART:20270102T013000Z
 DTEND:20270102T023000Z
-SUMMARY:Open House — Cassandra S — 29 spots
+SUMMARY:Open House — Cassandra S — 27 spots
 LOCATION:YogaSix Edgewater
 DESCRIPTION:Notes: FREE Restorative Deep Rest Practice\nCapacity: 31\nWait
  list: 0\nBook: https://members.yogasix.com/book/yogasix-edgewater/cr_10484
@@ -57,9 +57,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_104842
  226
 END:VEVENT
 BEGIN:VEVENT
-UID:bc020578-c9a1-463b-a3c6-de779f43ef3d
+UID:39753ab4-3f49-4e1a-a0be-4bc6c29c3322
 SEQUENCE:0
-DTSTAMP:20261229T005520Z
+DTSTAMP:20261229T075555Z
 DTSTART:20270107T020000Z
 DTEND:20270107T030000Z
 SUMMARY:Open House — Mariah J. — 24 spots
@@ -70,9 +70,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_104842
  485
 END:VEVENT
 BEGIN:VEVENT
-UID:c680ca56-924b-4ecf-b0d8-dee1860c6dcd
+UID:8fab0008-9ef5-4ac3-abb8-d78de7058405
 SEQUENCE:0
-DTSTAMP:20261229T005520Z
+DTSTAMP:20261229T075555Z
 DTSTART:20270107T190000Z
 DTEND:20270107T200000Z
 SUMMARY:Y6 Core — Anna A — 30 spots
@@ -83,9 +83,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_101897
  197
 END:VEVENT
 BEGIN:VEVENT
-UID:6fcf6c62-76f4-4ae7-8925-bcf1bb611abe
+UID:4c28d25b-0864-411b-af62-0e5ce73c6c72
 SEQUENCE:0
-DTSTAMP:20261229T005520Z
+DTSTAMP:20261229T075555Z
 DTSTART:20270109T190000Z
 DTEND:20270109T200000Z
 SUMMARY:Open House — Cassandra S — 27 spots
@@ -96,9 +96,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_104849
  502
 END:VEVENT
 BEGIN:VEVENT
-UID:0a50c5d4-ce3a-4503-b5eb-1f49ccf2d1d7
+UID:9f1f03cd-8107-4565-9aa5-87dc64eac76e
 SEQUENCE:0
-DTSTAMP:20261229T005520Z
+DTSTAMP:20261229T075555Z
 DTSTART:20270112T020000Z
 DTEND:20270112T030000Z
 SUMMARY:Open House — Kelsey S — 26 spots
