@@ -4,22 +4,9 @@ PRODID:-//sebbo.net//ical-generator//EN
 NAME:YogaSix Edgewater — Sculpt
 X-WR-CALNAME:YogaSix Edgewater — Sculpt
 BEGIN:VEVENT
-UID:abca15f2-ba83-4976-801e-001dd77fab3d
+UID:e97973de-7759-4136-a494-c77b6d7c03e9
 SEQUENCE:0
-DTSTAMP:20261229T161901Z
-DTSTART:20261229T003000Z
-DTEND:20261229T013000Z
-SUMMARY:Y6 Sculpt — Jane K — 17 spots
-LOCATION:YogaSix Edgewater
-DESCRIPTION:Capacity: 30\nWaitlist: 0\nBook: https://members.yogasix.com/b
- ook/yogasix-edgewater/cr_90382171
-URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_903821
- 71
-END:VEVENT
-BEGIN:VEVENT
-UID:e11f3e44-c8fb-4bc9-ab38-d5e93d091147
-SEQUENCE:0
-DTSTAMP:20261229T161901Z
+DTSTAMP:20261229T184127Z
 DTSTART:20261229T143000Z
 DTEND:20261229T151500Z
 SUMMARY:Y6 Sculpt Express (45m) — Anna A — 25 spots
@@ -30,12 +17,12 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_906145
  97
 END:VEVENT
 BEGIN:VEVENT
-UID:695d03e0-6665-466e-a282-316645f9c1b8
+UID:dce460d1-c6b8-4120-9d3a-8e482495461a
 SEQUENCE:0
-DTSTAMP:20261229T161901Z
+DTSTAMP:20261229T184127Z
 DTSTART:20261231T003000Z
 DTEND:20261231T013000Z
-SUMMARY:Y6 Sculpt — Kelsey S — 26 spots
+SUMMARY:Y6 Sculpt — Stephanie W. — 26 spots
 LOCATION:YogaSix Edgewater
 DESCRIPTION:Capacity: 30\nWaitlist: 0\nBook: https://members.yogasix.com/b
  ook/yogasix-edgewater/cr_90615979
@@ -43,12 +30,12 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_906159
  79
 END:VEVENT
 BEGIN:VEVENT
-UID:9e008757-4801-459a-a172-2d30d2f7f640
+UID:77e6d4c9-5d72-425f-9a85-b40109501dee
 SEQUENCE:0
-DTSTAMP:20261229T161901Z
+DTSTAMP:20261229T184127Z
 DTSTART:20261231T173000Z
 DTEND:20261231T183000Z
-SUMMARY:Y6 Sculpt — Kelsey S — 25 spots
+SUMMARY:Y6 Sculpt — Kelsey S — 24 spots
 LOCATION:YogaSix Edgewater
 DESCRIPTION:Capacity: 30\nWaitlist: 0\nBook: https://members.yogasix.com/b
  ook/yogasix-edgewater/cr_101296914
@@ -56,12 +43,12 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_101296
  914
 END:VEVENT
 BEGIN:VEVENT
-UID:66bcc436-7d0b-4446-ab4d-936b9a4a7cf3
+UID:bcbc9211-a56d-408d-b421-66e886959e25
 SEQUENCE:0
-DTSTAMP:20261229T161901Z
+DTSTAMP:20261229T184127Z
 DTSTART:20270102T173000Z
 DTEND:20270102T183000Z
-SUMMARY:Y6 Sculpt — Mariah J. — 29 spots
+SUMMARY:Y6 Sculpt — Scotty G — 29 spots
 LOCATION:YogaSix Edgewater
 DESCRIPTION:Capacity: 30\nWaitlist: 0\nBook: https://members.yogasix.com/b
  ook/yogasix-edgewater/cr_100462527
@@ -69,9 +56,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_100462
  527
 END:VEVENT
 BEGIN:VEVENT
-UID:9d70e497-03ca-4dc5-bb65-5aae5f55a544
+UID:3cd01a12-0f15-4ccd-ba04-ed10327797e4
 SEQUENCE:0
-DTSTAMP:20261229T161901Z
+DTSTAMP:20261229T184127Z
 DTSTART:20270103T160000Z
 DTEND:20270103T170000Z
 SUMMARY:Y6 Sculpt — Di C. — 30 spots
@@ -82,9 +69,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_100462
  594
 END:VEVENT
 BEGIN:VEVENT
-UID:5dd42de5-1d22-4785-8b89-7cf91e27a087
+UID:f6935c7f-509d-4681-9402-b702d7cf1b1d
 SEQUENCE:0
-DTSTAMP:20261229T161901Z
+DTSTAMP:20261229T184127Z
 DTSTART:20270105T003000Z
 DTEND:20270105T013000Z
 SUMMARY:Y6 Sculpt — Jane K — 28 spots
@@ -95,9 +82,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_100463
  362
 END:VEVENT
 BEGIN:VEVENT
-UID:a1263f4f-35cd-4b69-9a73-bcecccaf0ff3
+UID:7e7569ae-bad0-4943-9477-a0d54a1f489f
 SEQUENCE:0
-DTSTAMP:20261229T161901Z
+DTSTAMP:20261229T184127Z
 DTSTART:20270105T143000Z
 DTEND:20270105T151500Z
 SUMMARY:Y6 Sculpt Express (45m) — Anna A — 29 spots
@@ -108,9 +95,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_104986
  838
 END:VEVENT
 BEGIN:VEVENT
-UID:9e1ef687-9ea3-449c-8d0c-a026fa63b909
+UID:ac852db3-0bc5-4bfe-92ff-5c19530e9869
 SEQUENCE:0
-DTSTAMP:20261229T161901Z
+DTSTAMP:20261229T184127Z
 DTSTART:20270107T003000Z
 DTEND:20270107T013000Z
 SUMMARY:Y6 Sculpt — Di C. — 29 spots
@@ -121,9 +108,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_101893
  813
 END:VEVENT
 BEGIN:VEVENT
-UID:1029fba2-390d-46b2-92c1-94760690ae93
+UID:87b1a09b-758b-47af-afb9-c7aab92ec287
 SEQUENCE:0
-DTSTAMP:20261229T161901Z
+DTSTAMP:20261229T184127Z
 DTSTART:20270108T230000Z
 DTEND:20270109T000000Z
 SUMMARY:Y6 Sculpt — Stephanie W. — 29 spots
@@ -134,9 +121,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_101898
  879
 END:VEVENT
 BEGIN:VEVENT
-UID:1b0648d3-1ada-4450-9d22-e2130ce1819c
+UID:22fe6bb3-6637-4067-a68a-ba7152b3d531
 SEQUENCE:0
-DTSTAMP:20261229T161901Z
+DTSTAMP:20261229T184127Z
 DTSTART:20270109T173000Z
 DTEND:20270109T183000Z
 SUMMARY:Y6 Sculpt — Mariah J. — 29 spots
@@ -147,9 +134,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_100462
  528
 END:VEVENT
 BEGIN:VEVENT
-UID:f6c05829-c8a8-490a-9f5f-10b0637d7656
+UID:6930406c-82a0-4f07-a3d4-880593cfa2a8
 SEQUENCE:0
-DTSTAMP:20261229T161901Z
+DTSTAMP:20261229T184127Z
 DTSTART:20270110T160000Z
 DTEND:20270110T170000Z
 SUMMARY:Y6 Sculpt — Di C. — 30 spots
@@ -160,9 +147,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_100462
  595
 END:VEVENT
 BEGIN:VEVENT
-UID:9a48566c-c7e0-4372-8c43-41b689132f4b
+UID:f1ec591c-43d3-4d67-9561-3507270eee99
 SEQUENCE:0
-DTSTAMP:20261229T161901Z
+DTSTAMP:20261229T184127Z
 DTSTART:20270112T003000Z
 DTEND:20270112T013000Z
 SUMMARY:Y6 Sculpt — Jane K — 29 spots
@@ -173,9 +160,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_100463
  234
 END:VEVENT
 BEGIN:VEVENT
-UID:5cc19312-657e-4c92-b586-fcbcdd644ae5
+UID:6459a09d-52d2-49fd-aeb6-05dd840694aa
 SEQUENCE:0
-DTSTAMP:20261229T161901Z
+DTSTAMP:20261229T184127Z
 DTSTART:20270112T143000Z
 DTEND:20270112T151500Z
 SUMMARY:Y6 Sculpt Express (45m) — Anna A — 30 spots
@@ -186,9 +173,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_104986
  839
 END:VEVENT
 BEGIN:VEVENT
-UID:2d5b8c99-034c-49f1-9f4a-624bd81c24ff
+UID:fee32127-1cc6-4c45-a77d-d4ce633369d0
 SEQUENCE:0
-DTSTAMP:20261229T161901Z
+DTSTAMP:20261229T184127Z
 DTSTART:20270114T003000Z
 DTEND:20270114T013000Z
 SUMMARY:Y6 Sculpt — Di C. — 30 spots
@@ -197,5 +184,148 @@ DESCRIPTION:Capacity: 30\nWaitlist: 0\nBook: https://members.yogasix.com/b
  ook/yogasix-edgewater/cr_101893814
 URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_101893
  814
+END:VEVENT
+BEGIN:VEVENT
+UID:e7402bda-ccdc-4960-aed8-062fee0c2d97
+SEQUENCE:0
+DTSTAMP:20261229T184127Z
+DTSTART:20270115T230000Z
+DTEND:20270116T000000Z
+SUMMARY:Y6 Sculpt — Mariah J. — 30 spots
+LOCATION:YogaSix Edgewater
+DESCRIPTION:Capacity: 30\nWaitlist: 0\nBook: https://members.yogasix.com/b
+ ook/yogasix-edgewater/cr_101898880
+URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_101898
+ 880
+END:VEVENT
+BEGIN:VEVENT
+UID:e9cf5410-0a82-40f9-888e-70ab91b59a21
+SEQUENCE:0
+DTSTAMP:20261229T184127Z
+DTSTART:20270116T173000Z
+DTEND:20270116T183000Z
+SUMMARY:Y6 Sculpt — Mariah J. — 30 spots
+LOCATION:YogaSix Edgewater
+DESCRIPTION:Capacity: 30\nWaitlist: 0\nBook: https://members.yogasix.com/b
+ ook/yogasix-edgewater/cr_100462529
+URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_100462
+ 529
+END:VEVENT
+BEGIN:VEVENT
+UID:7c4e4036-6a2d-43c4-909b-5bdc4f8762b3
+SEQUENCE:0
+DTSTAMP:20261229T184127Z
+DTSTART:20270117T160000Z
+DTEND:20270117T170000Z
+SUMMARY:Y6 Sculpt — Di C. — 30 spots
+LOCATION:YogaSix Edgewater
+DESCRIPTION:Capacity: 30\nWaitlist: 0\nBook: https://members.yogasix.com/b
+ ook/yogasix-edgewater/cr_100462596
+URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_100462
+ 596
+END:VEVENT
+BEGIN:VEVENT
+UID:98de5ef2-1c46-44a9-ab2f-4b629bb9d071
+SEQUENCE:0
+DTSTAMP:20261229T184127Z
+DTSTART:20270119T003000Z
+DTEND:20270119T013000Z
+SUMMARY:Y6 Sculpt — Jane K — 30 spots
+LOCATION:YogaSix Edgewater
+DESCRIPTION:Capacity: 30\nWaitlist: 0\nBook: https://members.yogasix.com/b
+ ook/yogasix-edgewater/cr_100463235
+URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_100463
+ 235
+END:VEVENT
+BEGIN:VEVENT
+UID:6524e384-75cd-4668-86ab-0008bf16c9d0
+SEQUENCE:0
+DTSTAMP:20261229T184127Z
+DTSTART:20270119T143000Z
+DTEND:20270119T151500Z
+SUMMARY:Y6 Sculpt Express (45m) — Anna A — 30 spots
+LOCATION:YogaSix Edgewater
+DESCRIPTION:Capacity: 30\nWaitlist: 0\nBook: https://members.yogasix.com/b
+ ook/yogasix-edgewater/cr_104986840
+URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_104986
+ 840
+END:VEVENT
+BEGIN:VEVENT
+UID:e2056c67-016a-4857-b939-4044d8f0d09f
+SEQUENCE:0
+DTSTAMP:20261229T184127Z
+DTSTART:20270121T003000Z
+DTEND:20270121T013000Z
+SUMMARY:Y6 Sculpt — Di C. — 30 spots
+LOCATION:YogaSix Edgewater
+DESCRIPTION:Capacity: 30\nWaitlist: 0\nBook: https://members.yogasix.com/b
+ ook/yogasix-edgewater/cr_101893815
+URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_101893
+ 815
+END:VEVENT
+BEGIN:VEVENT
+UID:f2343ebe-ba6d-4367-85b5-2e0afd53b5aa
+SEQUENCE:0
+DTSTAMP:20261229T184127Z
+DTSTART:20270122T230000Z
+DTEND:20270123T000000Z
+SUMMARY:Y6 Sculpt — Stephanie W. — 30 spots
+LOCATION:YogaSix Edgewater
+DESCRIPTION:Capacity: 30\nWaitlist: 0\nBook: https://members.yogasix.com/b
+ ook/yogasix-edgewater/cr_101898881
+URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_101898
+ 881
+END:VEVENT
+BEGIN:VEVENT
+UID:4cef45a1-4949-45a8-b530-f4b4c0422d76
+SEQUENCE:0
+DTSTAMP:20261229T184127Z
+DTSTART:20270124T160000Z
+DTEND:20270124T170000Z
+SUMMARY:Y6 Sculpt — Di C. — 30 spots
+LOCATION:YogaSix Edgewater
+DESCRIPTION:Capacity: 30\nWaitlist: 0\nBook: https://members.yogasix.com/b
+ ook/yogasix-edgewater/cr_100462597
+URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_100462
+ 597
+END:VEVENT
+BEGIN:VEVENT
+UID:e0bdba27-d81a-4708-ad1d-aea014d2aae7
+SEQUENCE:0
+DTSTAMP:20261229T184127Z
+DTSTART:20270126T003000Z
+DTEND:20270126T013000Z
+SUMMARY:Y6 Sculpt — Jane K — 30 spots
+LOCATION:YogaSix Edgewater
+DESCRIPTION:Capacity: 30\nWaitlist: 0\nBook: https://members.yogasix.com/b
+ ook/yogasix-edgewater/cr_100463236
+URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_100463
+ 236
+END:VEVENT
+BEGIN:VEVENT
+UID:23fec900-a380-4577-8a3a-4ae9d5dccfbe
+SEQUENCE:0
+DTSTAMP:20261229T184127Z
+DTSTART:20270126T143000Z
+DTEND:20270126T151500Z
+SUMMARY:Y6 Sculpt Express (45m) — Anna A — 30 spots
+LOCATION:YogaSix Edgewater
+DESCRIPTION:Capacity: 30\nWaitlist: 0\nBook: https://members.yogasix.com/b
+ ook/yogasix-edgewater/cr_104986841
+URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_104986
+ 841
+END:VEVENT
+BEGIN:VEVENT
+UID:f879b564-8b0a-4900-9063-6a2b0bf8f03d
+SEQUENCE:0
+DTSTAMP:20261229T184127Z
+DTSTART:20270128T003000Z
+DTEND:20270128T013000Z
+SUMMARY:Y6 Sculpt — Di C. — 30 spots
+LOCATION:YogaSix Edgewater
+DESCRIPTION:Capacity: 30\nWaitlist: 0\nBook: https://members.yogasix.com/b
+ ook/yogasix-edgewater/cr_101893816
+URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_101893
+ 816
 END:VEVENT
 END:VCALENDAR
