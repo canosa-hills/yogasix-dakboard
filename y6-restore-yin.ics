@@ -4,12 +4,25 @@ PRODID:-//sebbo.net//ical-generator//EN
 NAME:YogaSix Edgewater — Restore/Yin
 X-WR-CALNAME:YogaSix Edgewater — Restore/Yin
 BEGIN:VEVENT
-UID:d244aa7d-da8b-4741-bb07-9815a289404c
+UID:c12bef5c-0bcc-4b5d-8a6d-b786d73454a1
 SEQUENCE:0
-DTSTAMP:20261230T182106Z
+DTSTAMP:20261230T225646Z
+DTSTART:20261230T020000Z
+DTEND:20261230T030000Z
+SUMMARY:Y6 Restore  — Jane K — 17 spots
+LOCATION:YogaSix Edgewater
+DESCRIPTION:Notes: Yin Edition\nCapacity: 27\nWaitlist: 0\nBook: https://m
+ embers.yogasix.com/book/yogasix-edgewater/cr_90615212
+URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_906152
+ 12
+END:VEVENT
+BEGIN:VEVENT
+UID:00066b7d-0d40-4e9e-9869-fd0db30a639a
+SEQUENCE:0
+DTSTAMP:20261230T225646Z
 DTSTART:20261230T230000Z
 DTEND:20261231T000000Z
-SUMMARY:Y6 Restore  — Cassandra S — 21 spots
+SUMMARY:Y6 Restore  — Cassandra S — 16 spots
 LOCATION:YogaSix Edgewater
 DESCRIPTION:Notes: Yin Edition\nCapacity: 27\nWaitlist: 0\nBook: https://m
  embers.yogasix.com/book/yogasix-edgewater/cr_92168612
@@ -17,9 +30,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_921686
  12
 END:VEVENT
 BEGIN:VEVENT
-UID:f1b5c112-b1b0-40db-9592-bdbe2a2a96c0
+UID:02f2dabe-52db-4d3c-9b7c-123192a5ab4c
 SEQUENCE:0
-DTSTAMP:20261230T182106Z
+DTSTAMP:20261230T225646Z
 DTSTART:20270103T190000Z
 DTEND:20270103T200000Z
 SUMMARY:Y6 Restore  — Kelsey S — 26 spots
@@ -30,9 +43,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_100462
  759
 END:VEVENT
 BEGIN:VEVENT
-UID:d2e229c6-5812-41f6-a1b3-822b6bd5b7b8
+UID:38bd0bf2-0468-44da-b6a9-04185ae7c989
 SEQUENCE:0
-DTSTAMP:20261230T182106Z
+DTSTAMP:20261230T225646Z
 DTSTART:20270104T020000Z
 DTEND:20270104T030000Z
 SUMMARY:Y6 Restore  — Scotty G — 25 spots
@@ -43,9 +56,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_100462
  982
 END:VEVENT
 BEGIN:VEVENT
-UID:05111a31-35f9-4a31-82c4-625f952f40b9
+UID:b383431d-acc2-4c7c-a8c2-d17cb4276b86
 SEQUENCE:0
-DTSTAMP:20261230T182106Z
+DTSTAMP:20261230T225646Z
 DTSTART:20270106T020000Z
 DTEND:20270106T030000Z
 SUMMARY:Y6 Restore  — Amanda FK — 25 spots
@@ -56,12 +69,12 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_100463
  837
 END:VEVENT
 BEGIN:VEVENT
-UID:41f628e8-7186-4e3a-91d6-4bb99f336c35
+UID:5ef1b745-3112-45e6-a6a4-ea6547a999e0
 SEQUENCE:0
-DTSTAMP:20261230T182106Z
+DTSTAMP:20261230T225646Z
 DTSTART:20270106T230000Z
 DTEND:20270107T000000Z
-SUMMARY:Y6 Restore  — Kelsey S — 27 spots
+SUMMARY:Y6 Restore  — Kelsey S — 26 spots
 LOCATION:YogaSix Edgewater
 DESCRIPTION:Notes: Yin Edition\nCapacity: 27\nWaitlist: 0\nBook: https://m
  embers.yogasix.com/book/yogasix-edgewater/cr_101893674
@@ -69,9 +82,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_101893
  674
 END:VEVENT
 BEGIN:VEVENT
-UID:c5c7da21-6ba2-4d7d-bc95-033d6d0dd4f6
+UID:6ac9394c-e75c-42eb-a470-5bee44edc49b
 SEQUENCE:0
-DTSTAMP:20261230T182106Z
+DTSTAMP:20261230T225646Z
 DTSTART:20270108T020000Z
 DTEND:20270108T030000Z
 SUMMARY:Y6 Restore  — Christina G. — 26 spots
@@ -82,9 +95,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_101897
  981
 END:VEVENT
 BEGIN:VEVENT
-UID:2ead69dc-f7d7-45b2-b9a4-8c89a2a8bb54
+UID:2f82e318-225e-408f-a77f-47fb305c24d6
 SEQUENCE:0
-DTSTAMP:20261230T182106Z
+DTSTAMP:20261230T225646Z
 DTSTART:20270108T190000Z
 DTEND:20270108T200000Z
 SUMMARY:Y6 Restore  — Cassandra S — 26 spots
@@ -95,9 +108,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_101898
  737
 END:VEVENT
 BEGIN:VEVENT
-UID:1acf387d-6b9a-4c27-8a4a-831101c257f9
+UID:ec4a7fb2-ee49-4b68-8ba4-55a58316161d
 SEQUENCE:0
-DTSTAMP:20261230T182106Z
+DTSTAMP:20261230T225646Z
 DTSTART:20270110T190000Z
 DTEND:20270110T200000Z
 SUMMARY:Y6 Restore  — Kelsey S — 25 spots
@@ -108,9 +121,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_100462
  760
 END:VEVENT
 BEGIN:VEVENT
-UID:fbc0d9ee-8289-423c-b3cf-12755c9c40bd
+UID:3b0a1b87-3a6d-4eea-8c54-12227cbb151f
 SEQUENCE:0
-DTSTAMP:20261230T182106Z
+DTSTAMP:20261230T225646Z
 DTSTART:20270111T020000Z
 DTEND:20270111T030000Z
 SUMMARY:Y6 Restore  — Scotty G — 26 spots
@@ -121,9 +134,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_100462
  983
 END:VEVENT
 BEGIN:VEVENT
-UID:14d0f6d2-4c20-4aa7-9a19-e8e70484cde7
+UID:516f5b01-5418-4a2d-8996-b9ee7144f99e
 SEQUENCE:0
-DTSTAMP:20261230T182106Z
+DTSTAMP:20261230T225646Z
 DTSTART:20270113T020000Z
 DTEND:20270113T030000Z
 SUMMARY:Y6 Restore  — Amanda FK — 26 spots
@@ -134,9 +147,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_100463
  838
 END:VEVENT
 BEGIN:VEVENT
-UID:1be58426-33f8-451d-85d2-a17811459afc
+UID:cb5d0228-15d2-4c8d-82ee-2ec495a08aca
 SEQUENCE:0
-DTSTAMP:20261230T182106Z
+DTSTAMP:20261230T225646Z
 DTSTART:20270113T230000Z
 DTEND:20270114T000000Z
 SUMMARY:Y6 Restore  — Kelsey S — 27 spots
@@ -145,161 +158,5 @@ DESCRIPTION:Notes: Yin Edition\nCapacity: 27\nWaitlist: 0\nBook: https://m
  embers.yogasix.com/book/yogasix-edgewater/cr_101893675
 URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_101893
  675
-END:VEVENT
-BEGIN:VEVENT
-UID:3e5a2a98-9cdd-4c3d-a0cb-df9720ab2bd9
-SEQUENCE:0
-DTSTAMP:20261230T182106Z
-DTSTART:20270115T020000Z
-DTEND:20270115T030000Z
-SUMMARY:Y6 Restore  — Christina G. — 26 spots
-LOCATION:YogaSix Edgewater
-DESCRIPTION:Capacity: 27\nWaitlist: 0\nBook: https://members.yogasix.com/b
- ook/yogasix-edgewater/cr_101897982
-URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_101897
- 982
-END:VEVENT
-BEGIN:VEVENT
-UID:a30da087-9f5a-464b-a168-eadc97e349ed
-SEQUENCE:0
-DTSTAMP:20261230T182106Z
-DTSTART:20270115T190000Z
-DTEND:20270115T200000Z
-SUMMARY:Y6 Restore  — Cassandra S — 27 spots
-LOCATION:YogaSix Edgewater
-DESCRIPTION:Notes: Yin Edition\nCapacity: 27\nWaitlist: 0\nBook: https://m
- embers.yogasix.com/book/yogasix-edgewater/cr_101898739
-URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_101898
- 739
-END:VEVENT
-BEGIN:VEVENT
-UID:5541da81-f198-4d45-8ef1-47acc5d10f24
-SEQUENCE:0
-DTSTAMP:20261230T182106Z
-DTSTART:20270117T190000Z
-DTEND:20270117T200000Z
-SUMMARY:Y6 Restore  — Kelsey S — 26 spots
-LOCATION:YogaSix Edgewater
-DESCRIPTION:Notes: Yin Edition\nCapacity: 27\nWaitlist: 0\nBook: https://m
- embers.yogasix.com/book/yogasix-edgewater/cr_100462761
-URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_100462
- 761
-END:VEVENT
-BEGIN:VEVENT
-UID:dd8395b2-e964-4c13-a14a-2f1991e5f9e8
-SEQUENCE:0
-DTSTAMP:20261230T182106Z
-DTSTART:20270118T020000Z
-DTEND:20270118T030000Z
-SUMMARY:Y6 Restore  — Scotty G — 26 spots
-LOCATION:YogaSix Edgewater
-DESCRIPTION:Notes: Candlelit Yin with Sound\nCapacity: 27\nWaitlist: 0\nBo
- ok: https://members.yogasix.com/book/yogasix-edgewater/cr_100462984
-URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_100462
- 984
-END:VEVENT
-BEGIN:VEVENT
-UID:fbfd43b3-c45b-4226-8e07-9c4753731c93
-SEQUENCE:0
-DTSTAMP:20261230T182106Z
-DTSTART:20270120T020000Z
-DTEND:20270120T030000Z
-SUMMARY:Y6 Restore  — Amanda FK — 26 spots
-LOCATION:YogaSix Edgewater
-DESCRIPTION:Notes: Yin Edition\nCapacity: 27\nWaitlist: 0\nBook: https://m
- embers.yogasix.com/book/yogasix-edgewater/cr_100463839
-URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_100463
- 839
-END:VEVENT
-BEGIN:VEVENT
-UID:3a07240d-0f9c-49a1-80e8-30176949f640
-SEQUENCE:0
-DTSTAMP:20261230T182106Z
-DTSTART:20270120T230000Z
-DTEND:20270121T000000Z
-SUMMARY:Y6 Restore  — Kelsey S — 27 spots
-LOCATION:YogaSix Edgewater
-DESCRIPTION:Notes: Yin Edition\nCapacity: 27\nWaitlist: 0\nBook: https://m
- embers.yogasix.com/book/yogasix-edgewater/cr_101893676
-URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_101893
- 676
-END:VEVENT
-BEGIN:VEVENT
-UID:0aaf82a3-35c7-4980-95c8-be8f9a78f122
-SEQUENCE:0
-DTSTAMP:20261230T182106Z
-DTSTART:20270122T020000Z
-DTEND:20270122T030000Z
-SUMMARY:Y6 Restore  — Christina G. — 26 spots
-LOCATION:YogaSix Edgewater
-DESCRIPTION:Capacity: 27\nWaitlist: 0\nBook: https://members.yogasix.com/b
- ook/yogasix-edgewater/cr_101897983
-URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_101897
- 983
-END:VEVENT
-BEGIN:VEVENT
-UID:51896f71-c715-4db7-b074-354de18fb003
-SEQUENCE:0
-DTSTAMP:20261230T182106Z
-DTSTART:20270122T190000Z
-DTEND:20270122T200000Z
-SUMMARY:Y6 Restore  — Cassandra S — 27 spots
-LOCATION:YogaSix Edgewater
-DESCRIPTION:Notes: Yin Edition\nCapacity: 27\nWaitlist: 0\nBook: https://m
- embers.yogasix.com/book/yogasix-edgewater/cr_101898740
-URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_101898
- 740
-END:VEVENT
-BEGIN:VEVENT
-UID:0319d9e6-419e-46bb-9d9f-4909dda8c16a
-SEQUENCE:0
-DTSTAMP:20261230T182106Z
-DTSTART:20270124T190000Z
-DTEND:20270124T200000Z
-SUMMARY:Y6 Restore  — Kelsey S — 26 spots
-LOCATION:YogaSix Edgewater
-DESCRIPTION:Notes: Yin Edition\nCapacity: 27\nWaitlist: 0\nBook: https://m
- embers.yogasix.com/book/yogasix-edgewater/cr_100462762
-URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_100462
- 762
-END:VEVENT
-BEGIN:VEVENT
-UID:69e2640c-b1b7-4afa-83d0-49b4d0d7cf3d
-SEQUENCE:0
-DTSTAMP:20261230T182106Z
-DTSTART:20270125T020000Z
-DTEND:20270125T030000Z
-SUMMARY:Y6 Restore  — Scotty G — 26 spots
-LOCATION:YogaSix Edgewater
-DESCRIPTION:Notes: Candlelit Yin with Sound\nCapacity: 27\nWaitlist: 0\nBo
- ok: https://members.yogasix.com/book/yogasix-edgewater/cr_100462985
-URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_100462
- 985
-END:VEVENT
-BEGIN:VEVENT
-UID:d1c3c849-6bc4-4463-a6dd-84e211df4d89
-SEQUENCE:0
-DTSTAMP:20261230T182106Z
-DTSTART:20270127T020000Z
-DTEND:20270127T030000Z
-SUMMARY:Y6 Restore  — Amanda FK — 26 spots
-LOCATION:YogaSix Edgewater
-DESCRIPTION:Notes: Yin Edition\nCapacity: 27\nWaitlist: 0\nBook: https://m
- embers.yogasix.com/book/yogasix-edgewater/cr_100463840
-URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_100463
- 840
-END:VEVENT
-BEGIN:VEVENT
-UID:7cd0f03e-2260-4db9-bce1-d163bce51b09
-SEQUENCE:0
-DTSTAMP:20261230T182106Z
-DTSTART:20270127T230000Z
-DTEND:20270128T000000Z
-SUMMARY:Y6 Restore  — Kelsey S — 27 spots
-LOCATION:YogaSix Edgewater
-DESCRIPTION:Notes: Yin Edition\nCapacity: 27\nWaitlist: 0\nBook: https://m
- embers.yogasix.com/book/yogasix-edgewater/cr_101893677
-URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_101893
- 677
 END:VEVENT
 END:VCALENDAR
