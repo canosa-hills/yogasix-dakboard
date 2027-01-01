@@ -4,9 +4,9 @@ PRODID:-//sebbo.net//ical-generator//EN
 NAME:YogaSix Edgewater — Slow Flow
 X-WR-CALNAME:YogaSix Edgewater — Slow Flow
 BEGIN:VEVENT
-UID:7a760026-14e7-4b20-8528-a31e4765b388
+UID:ef305cdd-b3e4-4de0-b76f-b7b06ebb9a89
 SEQUENCE:0
-DTSTAMP:20270101T184734Z
+DTSTAMP:20270101T220014Z
 DTSTART:20270102T190000Z
 DTEND:20270102T200000Z
 SUMMARY:Y6 Slow Flow  — Cassandra S — 28 spots
@@ -17,9 +17,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_104880
  694
 END:VEVENT
 BEGIN:VEVENT
-UID:22b7e42a-de53-4f4e-9587-40e4b28b06a6
+UID:8471e458-48bb-41bd-8823-97d91535b0c9
 SEQUENCE:0
-DTSTAMP:20270101T184734Z
+DTSTAMP:20270101T220014Z
 DTSTART:20270104T143000Z
 DTEND:20270104T153000Z
 SUMMARY:Y6 Slow Flow  — Jessie L — 29 spots
@@ -30,9 +30,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_100463
  037
 END:VEVENT
 BEGIN:VEVENT
-UID:ad3b83f9-5c35-4cf4-9119-b788f74dc2da
+UID:7c0c7e71-aac4-4d96-88dd-2c3427ce5c79
 SEQUENCE:0
-DTSTAMP:20270101T184734Z
+DTSTAMP:20270101T220014Z
 DTSTART:20270105T020000Z
 DTEND:20270105T030000Z
 SUMMARY:Y6 Slow Flow  — Kelsey S — 25 spots
@@ -43,12 +43,12 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_100463
  370
 END:VEVENT
 BEGIN:VEVENT
-UID:d07a26aa-8142-42b3-8d92-a2a427071bc3
+UID:fe2b5464-78bf-454f-9968-1e76b9bc7b7b
 SEQUENCE:0
-DTSTAMP:20270101T184734Z
+DTSTAMP:20270101T220014Z
 DTSTART:20270105T230000Z
 DTEND:20270106T000000Z
-SUMMARY:Y6 Slow Flow  — Madison S — 29 spots
+SUMMARY:Y6 Slow Flow  — Madison S — 28 spots
 LOCATION:YogaSix Edgewater
 DESCRIPTION:Notes: Slow Flow Evolved\nCapacity: 30\nWaitlist: 0\nBook: htt
  ps://members.yogasix.com/book/yogasix-edgewater/cr_100463665
@@ -56,12 +56,12 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_100463
  665
 END:VEVENT
 BEGIN:VEVENT
-UID:ee34825e-babf-4ab7-8680-97a6933ded6e
+UID:536f28ee-e387-4480-89c4-4be5dae2261c
 SEQUENCE:0
-DTSTAMP:20270101T184734Z
+DTSTAMP:20270101T220014Z
 DTSTART:20270106T143000Z
 DTEND:20270106T153000Z
-SUMMARY:Y6 Slow Flow  — Amanda FK — 29 spots
+SUMMARY:Y6 Slow Flow  — Amanda FK — 28 spots
 LOCATION:YogaSix Edgewater
 DESCRIPTION:Capacity: 30\nWaitlist: 0\nBook: https://members.yogasix.com/b
  ook/yogasix-edgewater/cr_103923939
@@ -69,12 +69,12 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_103923
  939
 END:VEVENT
 BEGIN:VEVENT
-UID:4429973b-38cf-453e-b0db-c401ff5e3df1
+UID:db432109-7a05-49b4-bef2-34bc8cd4a25a
 SEQUENCE:0
-DTSTAMP:20270101T184734Z
+DTSTAMP:20270101T220014Z
 DTSTART:20270107T230000Z
 DTEND:20270108T000000Z
-SUMMARY:Y6 Slow Flow  — Scotty G — 30 spots
+SUMMARY:Y6 Slow Flow  — Scotty G — 29 spots
 LOCATION:YogaSix Edgewater
 DESCRIPTION:Capacity: 30\nWaitlist: 0\nBook: https://members.yogasix.com/b
  ook/yogasix-edgewater/cr_101893563
@@ -82,12 +82,12 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_101893
  563
 END:VEVENT
 BEGIN:VEVENT
-UID:8cd6ed16-9907-4bc0-a851-c7ceaec13481
+UID:43789bf5-0b9b-4470-8d50-3970825f41ad
 SEQUENCE:0
-DTSTAMP:20270101T184734Z
+DTSTAMP:20270101T220014Z
 DTSTART:20270108T130000Z
 DTEND:20270108T140000Z
-SUMMARY:Y6 Slow Flow  — Jane K — 30 spots
+SUMMARY:Y6 Slow Flow  — Jane K — 29 spots
 LOCATION:YogaSix Edgewater
 DESCRIPTION:Capacity: 30\nWaitlist: 0\nBook: https://members.yogasix.com/b
  ook/yogasix-edgewater/cr_101898303
@@ -95,9 +95,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_101898
  303
 END:VEVENT
 BEGIN:VEVENT
-UID:c804ad5f-c135-4f92-85b0-058ead7aa7bb
+UID:900a7880-d656-4ff7-a2db-ffb2ea3d7d92
 SEQUENCE:0
-DTSTAMP:20270101T184734Z
+DTSTAMP:20270101T220014Z
 DTSTART:20270111T143000Z
 DTEND:20270111T153000Z
 SUMMARY:Y6 Slow Flow  — Jessie L — 28 spots
@@ -108,9 +108,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_100463
  038
 END:VEVENT
 BEGIN:VEVENT
-UID:69c14805-b8b8-4d39-9306-355bc52cbafe
+UID:3eea53f3-67f8-485a-82b9-88b6257c8ad3
 SEQUENCE:0
-DTSTAMP:20270101T184734Z
+DTSTAMP:20270101T220014Z
 DTSTART:20270112T230000Z
 DTEND:20270113T000000Z
 SUMMARY:Y6 Slow Flow  — Madison S — 30 spots
@@ -121,9 +121,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_100463
  666
 END:VEVENT
 BEGIN:VEVENT
-UID:5c518d35-0b33-4b08-a0d3-6facdf822a88
+UID:73e75883-c6ce-49cf-aa16-61bd0288e3cf
 SEQUENCE:0
-DTSTAMP:20270101T184734Z
+DTSTAMP:20270101T220014Z
 DTSTART:20270113T143000Z
 DTEND:20270113T153000Z
 SUMMARY:Y6 Slow Flow  — Amanda FK — 28 spots
@@ -132,200 +132,5 @@ DESCRIPTION:Capacity: 30\nWaitlist: 0\nBook: https://members.yogasix.com/b
  ook/yogasix-edgewater/cr_103923940
 URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_103923
  940
-END:VEVENT
-BEGIN:VEVENT
-UID:e8a43cb8-13d5-41b5-bd72-08e94747c0a5
-SEQUENCE:0
-DTSTAMP:20270101T184734Z
-DTSTART:20270114T230000Z
-DTEND:20270115T000000Z
-SUMMARY:Y6 Slow Flow  — Scotty G — 28 spots
-LOCATION:YogaSix Edgewater
-DESCRIPTION:Capacity: 30\nWaitlist: 0\nBook: https://members.yogasix.com/b
- ook/yogasix-edgewater/cr_101893564
-URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_101893
- 564
-END:VEVENT
-BEGIN:VEVENT
-UID:0d7b4b99-ffe2-4e83-a0c5-ccf5c7a5f847
-SEQUENCE:0
-DTSTAMP:20270101T184734Z
-DTSTART:20270115T130000Z
-DTEND:20270115T140000Z
-SUMMARY:Y6 Slow Flow  — Jane K — 30 spots
-LOCATION:YogaSix Edgewater
-DESCRIPTION:Capacity: 30\nWaitlist: 0\nBook: https://members.yogasix.com/b
- ook/yogasix-edgewater/cr_101898304
-URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_101898
- 304
-END:VEVENT
-BEGIN:VEVENT
-UID:320296a0-85d9-4d0d-8f5b-690fc79a5f8a
-SEQUENCE:0
-DTSTAMP:20270101T184734Z
-DTSTART:20270116T190000Z
-DTEND:20270116T200000Z
-SUMMARY:Y6 Slow Flow  — Cassandra S — 29 spots
-LOCATION:YogaSix Edgewater
-DESCRIPTION:Notes: Pre & Post-Natal 75 mins\nCapacity: 30\nWaitlist: 0\nBo
- ok: https://members.yogasix.com/book/yogasix-edgewater/cr_104880696
-URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_104880
- 696
-END:VEVENT
-BEGIN:VEVENT
-UID:65470f81-8247-4bc2-ad75-3a8d6cddda75
-SEQUENCE:0
-DTSTAMP:20270101T184734Z
-DTSTART:20270118T143000Z
-DTEND:20270118T153000Z
-SUMMARY:Y6 Slow Flow  — Jessie L — 29 spots
-LOCATION:YogaSix Edgewater
-DESCRIPTION:Capacity: 30\nWaitlist: 0\nBook: https://members.yogasix.com/b
- ook/yogasix-edgewater/cr_100463039
-URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_100463
- 039
-END:VEVENT
-BEGIN:VEVENT
-UID:beb4149b-253e-43f2-ab1e-cec5d4f193fe
-SEQUENCE:0
-DTSTAMP:20270101T184734Z
-DTSTART:20270119T020000Z
-DTEND:20270119T030000Z
-SUMMARY:Y6 Slow Flow  — Kelsey S — 30 spots
-LOCATION:YogaSix Edgewater
-DESCRIPTION:Notes: Chakra Series: Sacral\nCapacity: 30\nWaitlist: 0\nBook:
-  https://members.yogasix.com/book/yogasix-edgewater/cr_100463293
-URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_100463
- 293
-END:VEVENT
-BEGIN:VEVENT
-UID:3b01bf75-8fb2-4427-a6d9-1187782c1bb3
-SEQUENCE:0
-DTSTAMP:20270101T184734Z
-DTSTART:20270119T230000Z
-DTEND:20270120T000000Z
-SUMMARY:Y6 Slow Flow  — Madison S — 30 spots
-LOCATION:YogaSix Edgewater
-DESCRIPTION:Notes: Slow Flow Evolved\nCapacity: 30\nWaitlist: 0\nBook: htt
- ps://members.yogasix.com/book/yogasix-edgewater/cr_100463594
-URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_100463
- 594
-END:VEVENT
-BEGIN:VEVENT
-UID:737a0120-72ba-42b9-ac07-48c0ed89ccbb
-SEQUENCE:0
-DTSTAMP:20270101T184734Z
-DTSTART:20270120T143000Z
-DTEND:20270120T153000Z
-SUMMARY:Y6 Slow Flow  — Amanda FK — 29 spots
-LOCATION:YogaSix Edgewater
-DESCRIPTION:Capacity: 30\nWaitlist: 0\nBook: https://members.yogasix.com/b
- ook/yogasix-edgewater/cr_103923941
-URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_103923
- 941
-END:VEVENT
-BEGIN:VEVENT
-UID:59926d9e-d6b5-4991-b0a8-1d6b2ce38820
-SEQUENCE:0
-DTSTAMP:20270101T184734Z
-DTSTART:20270121T230000Z
-DTEND:20270122T000000Z
-SUMMARY:Y6 Slow Flow  — Scotty G — 30 spots
-LOCATION:YogaSix Edgewater
-DESCRIPTION:Capacity: 30\nWaitlist: 0\nBook: https://members.yogasix.com/b
- ook/yogasix-edgewater/cr_101893565
-URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_101893
- 565
-END:VEVENT
-BEGIN:VEVENT
-UID:61aea67d-fbb8-47b7-8027-955028b1b288
-SEQUENCE:0
-DTSTAMP:20270101T184734Z
-DTSTART:20270122T130000Z
-DTEND:20270122T140000Z
-SUMMARY:Y6 Slow Flow  — Jane K — 30 spots
-LOCATION:YogaSix Edgewater
-DESCRIPTION:Capacity: 30\nWaitlist: 0\nBook: https://members.yogasix.com/b
- ook/yogasix-edgewater/cr_101898305
-URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_101898
- 305
-END:VEVENT
-BEGIN:VEVENT
-UID:710c1816-9126-4aaa-ae72-b0135255bf6f
-SEQUENCE:0
-DTSTAMP:20270101T184734Z
-DTSTART:20270125T143000Z
-DTEND:20270125T153000Z
-SUMMARY:Y6 Slow Flow  — Jessie L — 29 spots
-LOCATION:YogaSix Edgewater
-DESCRIPTION:Capacity: 30\nWaitlist: 0\nBook: https://members.yogasix.com/b
- ook/yogasix-edgewater/cr_100463040
-URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_100463
- 040
-END:VEVENT
-BEGIN:VEVENT
-UID:d9069318-cc82-4326-b375-3c7733376d02
-SEQUENCE:0
-DTSTAMP:20270101T184734Z
-DTSTART:20270126T020000Z
-DTEND:20270126T030000Z
-SUMMARY:Y6 Slow Flow  — Kelsey S — 30 spots
-LOCATION:YogaSix Edgewater
-DESCRIPTION:Notes: Chakra Series: Solar Plexus\nCapacity: 30\nWaitlist: 0\
- nBook: https://members.yogasix.com/book/yogasix-edgewater/cr_100463294
-URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_100463
- 294
-END:VEVENT
-BEGIN:VEVENT
-UID:967ff3dc-54d7-4074-a208-80df4386e72c
-SEQUENCE:0
-DTSTAMP:20270101T184734Z
-DTSTART:20270126T230000Z
-DTEND:20270127T000000Z
-SUMMARY:Y6 Slow Flow  — Madison S — 30 spots
-LOCATION:YogaSix Edgewater
-DESCRIPTION:Notes: Slow Flow Evolved\nCapacity: 30\nWaitlist: 0\nBook: htt
- ps://members.yogasix.com/book/yogasix-edgewater/cr_100463595
-URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_100463
- 595
-END:VEVENT
-BEGIN:VEVENT
-UID:faf38e77-fb62-49b0-bc30-3c2a236b8e20
-SEQUENCE:0
-DTSTAMP:20270101T184734Z
-DTSTART:20270127T143000Z
-DTEND:20270127T153000Z
-SUMMARY:Y6 Slow Flow  — Amanda FK — 29 spots
-LOCATION:YogaSix Edgewater
-DESCRIPTION:Capacity: 30\nWaitlist: 0\nBook: https://members.yogasix.com/b
- ook/yogasix-edgewater/cr_103923942
-URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_103923
- 942
-END:VEVENT
-BEGIN:VEVENT
-UID:156ce15f-0b5d-4950-8036-0cbbca8c85c8
-SEQUENCE:0
-DTSTAMP:20270101T184734Z
-DTSTART:20270128T230000Z
-DTEND:20270129T000000Z
-SUMMARY:Y6 Slow Flow  — Scotty G — 30 spots
-LOCATION:YogaSix Edgewater
-DESCRIPTION:Capacity: 30\nWaitlist: 0\nBook: https://members.yogasix.com/b
- ook/yogasix-edgewater/cr_101893566
-URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_101893
- 566
-END:VEVENT
-BEGIN:VEVENT
-UID:a138770d-3443-4f94-a205-c1251bf7018c
-SEQUENCE:0
-DTSTAMP:20270101T184734Z
-DTSTART:20270129T130000Z
-DTEND:20270129T140000Z
-SUMMARY:Y6 Slow Flow  — Jane K — 30 spots
-LOCATION:YogaSix Edgewater
-DESCRIPTION:Capacity: 30\nWaitlist: 0\nBook: https://members.yogasix.com/b
- ook/yogasix-edgewater/cr_101898306
-URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_101898
- 306
 END:VEVENT
 END:VCALENDAR

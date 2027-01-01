@@ -4,9 +4,9 @@ PRODID:-//sebbo.net//ical-generator//EN
 NAME:YogaSix Edgewater — Other
 X-WR-CALNAME:YogaSix Edgewater — Other
 BEGIN:VEVENT
-UID:9879b969-bace-45c1-907c-5517d299eba0
+UID:900df04e-788c-431a-b554-8889f2f65f6a
 SEQUENCE:0
-DTSTAMP:20270101T184734Z
+DTSTAMP:20270101T220014Z
 DTSTART:20270101T173000Z
 DTEND:20270101T183000Z
 SUMMARY:Open House — Kelsey S — 1 spots
@@ -17,12 +17,12 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_104841
  574
 END:VEVENT
 BEGIN:VEVENT
-UID:2e773be4-bbd8-4dca-89ba-166afa19719f
+UID:009ffcb5-d20d-4c67-9432-367d776dc53c
 SEQUENCE:0
-DTSTAMP:20270101T184734Z
+DTSTAMP:20270101T220014Z
 DTSTART:20270101T190000Z
 DTEND:20270101T200000Z
-SUMMARY:Open House — Kelsey S — 3 spots
+SUMMARY:Open House — Kelsey S — 0 spots
 LOCATION:YogaSix Edgewater
 DESCRIPTION:Notes: FREE! Power Flow\nCapacity: 31\nWaitlist: 0\nBook: http
  s://members.yogasix.com/book/yogasix-edgewater/cr_104841679
@@ -30,12 +30,12 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_104841
  679
 END:VEVENT
 BEGIN:VEVENT
-UID:c82b6414-6b85-47ac-a4fc-55ba5df198de
+UID:2ca71636-b598-4ea8-8b62-6c94d9a246b7
 SEQUENCE:0
-DTSTAMP:20270101T184734Z
+DTSTAMP:20270101T220014Z
 DTSTART:20270102T013000Z
 DTEND:20270102T023000Z
-SUMMARY:Open House — Cassandra S — 18 spots
+SUMMARY:Open House — Cassandra S — 14 spots
 LOCATION:YogaSix Edgewater
 DESCRIPTION:Notes: FREE Restorative Deep Rest Practice\nCapacity: 31\nWait
  list: 0\nBook: https://members.yogasix.com/book/yogasix-edgewater/cr_10484
@@ -44,9 +44,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_104842
  226
 END:VEVENT
 BEGIN:VEVENT
-UID:0f746090-7379-49be-86de-1d46c962ad9d
+UID:7999c754-b37a-44e8-a46b-4c86c9a72d49
 SEQUENCE:0
-DTSTAMP:20270101T184734Z
+DTSTAMP:20270101T220014Z
 DTSTART:20270107T020000Z
 DTEND:20270107T030000Z
 SUMMARY:Open House — Mariah J. — 23 spots
@@ -57,9 +57,22 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_104842
  485
 END:VEVENT
 BEGIN:VEVENT
-UID:cdfc4cec-ec01-4980-b2ab-afef084989cd
+UID:65b4d590-5d4e-47cf-bb6d-2845bffc564d
 SEQUENCE:0
-DTSTAMP:20270101T184734Z
+DTSTAMP:20270101T220014Z
+DTSTART:20270107T190000Z
+DTEND:20270107T200000Z
+SUMMARY:Y6 Core — Anna A — 30 spots
+LOCATION:YogaSix Edgewater
+DESCRIPTION:Notes: Burn-Pilates Inspired\nCapacity: 30\nWaitlist: 0\nBook:
+  https://members.yogasix.com/book/yogasix-edgewater/cr_101897197
+URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_101897
+ 197
+END:VEVENT
+BEGIN:VEVENT
+UID:3ca552d1-9147-4819-a598-51dd7c57aa46
+SEQUENCE:0
+DTSTAMP:20270101T220014Z
 DTSTART:20270109T190000Z
 DTEND:20270109T200000Z
 SUMMARY:Open House — Cassandra S — 27 spots
@@ -70,43 +83,16 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_104849
  502
 END:VEVENT
 BEGIN:VEVENT
-UID:6f96e4ae-be85-4ffd-b1e5-d87129448356
+UID:24e660ec-5b7a-493a-ba3f-bc1b12419540
 SEQUENCE:0
-DTSTAMP:20270101T184734Z
+DTSTAMP:20270101T220014Z
 DTSTART:20270112T020000Z
 DTEND:20270112T030000Z
-SUMMARY:Open House — Kelsey S — 24 spots
+SUMMARY:Open House — Kelsey S — 23 spots
 LOCATION:YogaSix Edgewater
-DESCRIPTION:Notes: FREE Slow Flow! Chakra Series: Root\nCapacity: 31\nWait
- list: 0\nBook: https://members.yogasix.com/book/yogasix-edgewater/cr_10484
- 2602
+DESCRIPTION:Notes: FREE! Slow Flow\nCapacity: 31\nWaitlist: 0\nBook: https
+ ://members.yogasix.com/book/yogasix-edgewater/cr_104842602
 URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_104842
  602
-END:VEVENT
-BEGIN:VEVENT
-UID:e6bbf1f6-b256-44fa-a942-ba1488ab87f7
-SEQUENCE:0
-DTSTAMP:20270101T184734Z
-DTSTART:20270123T173000Z
-DTEND:20270123T183000Z
-SUMMARY:Open House — Mariah J. — 25 spots
-LOCATION:YogaSix Edgewater
-DESCRIPTION:Notes: FREE! Sculpt and Flow\nCapacity: 31\nWaitlist: 0\nBook:
-  https://members.yogasix.com/book/yogasix-edgewater/cr_104842823
-URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_104842
- 823
-END:VEVENT
-BEGIN:VEVENT
-UID:d02c92f8-8221-4f91-a8fb-ef5b4ecadafa
-SEQUENCE:0
-DTSTAMP:20270101T184734Z
-DTSTART:20270129T020000Z
-DTEND:20270129T030000Z
-SUMMARY:Open House — Christina G. — 30 spots
-LOCATION:YogaSix Edgewater
-DESCRIPTION:Notes: FREE! Restorative Yoga\nCapacity: 31\nWaitlist: 0\nBook
- : https://members.yogasix.com/book/yogasix-edgewater/cr_104843140
-URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_104843
- 140
 END:VEVENT
 END:VCALENDAR
