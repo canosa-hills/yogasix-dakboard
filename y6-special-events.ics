@@ -4,9 +4,9 @@ PRODID:-//sebbo.net//ical-generator//EN
 NAME:YogaSix Edgewater — Special Events / Workshops
 X-WR-CALNAME:YogaSix Edgewater — Special Events / Workshops
 BEGIN:VEVENT
-UID:a36312c1-507b-4e47-a691-1ba34a08f730
+UID:51fd18ae-5c72-4ef8-8568-d536c64e4c1f
 SEQUENCE:0
-DTSTAMP:20270102T023706Z
+DTSTAMP:20270102T093548Z
 DTSTART:20270109T020000Z
 DTEND:20270109T033000Z
 SUMMARY:Workshop 90 (Free for Members) — Kelsey S — 28 spots
@@ -17,9 +17,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_104853
  463
 END:VEVENT
 BEGIN:VEVENT
-UID:c8ced8a7-d0c9-4958-99a3-b9a8608ba72e
+UID:7aacbfe9-f102-410d-94c0-2046bee157fc
 SEQUENCE:0
-DTSTAMP:20270102T023706Z
+DTSTAMP:20270102T093548Z
 DTSTART:20270109T020000Z
 DTEND:20270109T033000Z
 SUMMARY:Workshop - 90 min ($45) — Kelsey  S. — 40 spots
@@ -30,12 +30,12 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_104853
  465
 END:VEVENT
 BEGIN:VEVENT
-UID:2478de5f-de4e-4b8c-86da-2828297616c0
+UID:6d395f4a-8918-4aa5-948e-23b8c073ad0c
 SEQUENCE:0
-DTSTAMP:20270102T023706Z
+DTSTAMP:20270102T093548Z
 DTSTART:20270111T130000Z
 DTEND:20270111T140000Z
-SUMMARY:Workshop - 60 min ($100) — Jane K — 12 spots
+SUMMARY:Workshop - 60 min ($100) — Jane K — 13 spots
 LOCATION:YogaSix Edgewater
 DESCRIPTION:Notes: TXT TO BOOK-6wks-Sculpt Boot Camp\nCapacity: 16\nBook: 
  https://members.yogasix.com/book/yogasix-edgewater/cr_105433028
