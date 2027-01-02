@@ -4,62 +4,62 @@ PRODID:-//sebbo.net//ical-generator//EN
 NAME:YogaSix Edgewater — Other
 X-WR-CALNAME:YogaSix Edgewater — Other
 BEGIN:VEVENT
-UID:900df04e-788c-431a-b554-8889f2f65f6a
+UID:5d8a426e-95e9-49bc-a242-cbf2fa2153c7
 SEQUENCE:0
-DTSTAMP:20270101T220014Z
+DTSTAMP:20270102T023706Z
 DTSTART:20270101T173000Z
 DTEND:20270101T183000Z
-SUMMARY:Open House — Kelsey S — 1 spots
+SUMMARY:Open House — Kelsey S — 0 spots
 LOCATION:YogaSix Edgewater
-DESCRIPTION:Notes: FREE! Slow Flow\nCapacity: 31\nWaitlist: 0\nBook: https
+DESCRIPTION:Notes: FREE! Slow Flow\nCapacity: 16\nWaitlist: 0\nBook: https
  ://members.yogasix.com/book/yogasix-edgewater/cr_104841574
 URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_104841
  574
 END:VEVENT
 BEGIN:VEVENT
-UID:009ffcb5-d20d-4c67-9432-367d776dc53c
+UID:41e0082c-a338-4903-8ba0-ac58c2386a08
 SEQUENCE:0
-DTSTAMP:20270101T220014Z
+DTSTAMP:20270102T023706Z
 DTSTART:20270101T190000Z
 DTEND:20270101T200000Z
 SUMMARY:Open House — Kelsey S — 0 spots
 LOCATION:YogaSix Edgewater
-DESCRIPTION:Notes: FREE! Power Flow\nCapacity: 31\nWaitlist: 0\nBook: http
+DESCRIPTION:Notes: FREE! Power Flow\nCapacity: 16\nWaitlist: 0\nBook: http
  s://members.yogasix.com/book/yogasix-edgewater/cr_104841679
 URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_104841
  679
 END:VEVENT
 BEGIN:VEVENT
-UID:2ca71636-b598-4ea8-8b62-6c94d9a246b7
+UID:d37e4382-d72d-4c59-8351-f90ceca2e2f8
 SEQUENCE:0
-DTSTAMP:20270101T220014Z
+DTSTAMP:20270102T023706Z
 DTSTART:20270102T013000Z
 DTEND:20270102T023000Z
-SUMMARY:Open House — Cassandra S — 14 spots
+SUMMARY:Open House — Cassandra S — 0 spots
 LOCATION:YogaSix Edgewater
-DESCRIPTION:Notes: FREE Restorative Deep Rest Practice\nCapacity: 31\nWait
- list: 0\nBook: https://members.yogasix.com/book/yogasix-edgewater/cr_10484
+DESCRIPTION:Notes: FREE Restorative Deep Rest Practice\nCapacity: 16\nWait
+ list: 1\nBook: https://members.yogasix.com/book/yogasix-edgewater/cr_10484
  2226
 URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_104842
  226
 END:VEVENT
 BEGIN:VEVENT
-UID:7999c754-b37a-44e8-a46b-4c86c9a72d49
+UID:83cd9364-0482-4f3a-baa4-13718d54901f
 SEQUENCE:0
-DTSTAMP:20270101T220014Z
+DTSTAMP:20270102T023706Z
 DTSTART:20270107T020000Z
 DTEND:20270107T030000Z
-SUMMARY:Open House — Mariah J. — 23 spots
+SUMMARY:Open House — Mariah J. — 7 spots
 LOCATION:YogaSix Edgewater
-DESCRIPTION:Notes: FREE! Hot Set Sequence\nCapacity: 31\nWaitlist: 0\nBook
+DESCRIPTION:Notes: FREE! Hot Set Sequence\nCapacity: 16\nWaitlist: 0\nBook
  : https://members.yogasix.com/book/yogasix-edgewater/cr_104842485
 URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_104842
  485
 END:VEVENT
 BEGIN:VEVENT
-UID:65b4d590-5d4e-47cf-bb6d-2845bffc564d
+UID:03a4d9fc-85ce-4b4b-a1bd-073368f879b9
 SEQUENCE:0
-DTSTAMP:20270101T220014Z
+DTSTAMP:20270102T023706Z
 DTSTART:20270107T190000Z
 DTEND:20270107T200000Z
 SUMMARY:Y6 Core — Anna A — 30 spots
@@ -70,27 +70,27 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_101897
  197
 END:VEVENT
 BEGIN:VEVENT
-UID:3ca552d1-9147-4819-a598-51dd7c57aa46
+UID:70f731b1-9627-4168-ab8f-71926c1aaf9e
 SEQUENCE:0
-DTSTAMP:20270101T220014Z
+DTSTAMP:20270102T023706Z
 DTSTART:20270109T190000Z
 DTEND:20270109T200000Z
-SUMMARY:Open House — Cassandra S — 27 spots
+SUMMARY:Open House — Cassandra S — 12 spots
 LOCATION:YogaSix Edgewater
-DESCRIPTION:Notes: FREE Yoga 101 Class\nCapacity: 31\nWaitlist: 0\nBook: h
+DESCRIPTION:Notes: FREE Yoga 101 Class\nCapacity: 16\nWaitlist: 0\nBook: h
  ttps://members.yogasix.com/book/yogasix-edgewater/cr_104849502
 URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_104849
  502
 END:VEVENT
 BEGIN:VEVENT
-UID:24e660ec-5b7a-493a-ba3f-bc1b12419540
+UID:e69f565e-78e3-4278-9d0c-908746eca81c
 SEQUENCE:0
-DTSTAMP:20270101T220014Z
+DTSTAMP:20270102T023706Z
 DTSTART:20270112T020000Z
 DTEND:20270112T030000Z
-SUMMARY:Open House — Kelsey S — 23 spots
+SUMMARY:Open House — Kelsey S — 8 spots
 LOCATION:YogaSix Edgewater
-DESCRIPTION:Notes: FREE! Slow Flow\nCapacity: 31\nWaitlist: 0\nBook: https
+DESCRIPTION:Notes: FREE! Slow Flow\nCapacity: 16\nWaitlist: 0\nBook: https
  ://members.yogasix.com/book/yogasix-edgewater/cr_104842602
 URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_104842
  602

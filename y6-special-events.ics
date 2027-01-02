@@ -4,12 +4,12 @@ PRODID:-//sebbo.net//ical-generator//EN
 NAME:YogaSix Edgewater — Special Events / Workshops
 X-WR-CALNAME:YogaSix Edgewater — Special Events / Workshops
 BEGIN:VEVENT
-UID:97869fce-7c29-4723-a575-1d5be896ad80
+UID:a36312c1-507b-4e47-a691-1ba34a08f730
 SEQUENCE:0
-DTSTAMP:20270101T220014Z
+DTSTAMP:20270102T023706Z
 DTSTART:20270109T020000Z
 DTEND:20270109T033000Z
-SUMMARY:Workshop 90 (Free for Members) — Kelsey S — 29 spots
+SUMMARY:Workshop 90 (Free for Members) — Kelsey S — 28 spots
 LOCATION:YogaSix Edgewater
 DESCRIPTION:Notes: Circular Breathwork\nCapacity: 30\nWaitlist: 0\nBook: h
  ttps://members.yogasix.com/book/yogasix-edgewater/cr_104853463
@@ -17,9 +17,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_104853
  463
 END:VEVENT
 BEGIN:VEVENT
-UID:108ba1a3-ab02-47ca-a9d2-dcb4ad923043
+UID:c8ced8a7-d0c9-4958-99a3-b9a8608ba72e
 SEQUENCE:0
-DTSTAMP:20270101T220014Z
+DTSTAMP:20270102T023706Z
 DTSTART:20270109T020000Z
 DTEND:20270109T033000Z
 SUMMARY:Workshop - 90 min ($45) — Kelsey  S. — 40 spots
@@ -30,9 +30,9 @@ URL;VALUE=URI:https://members.yogasix.com/book/yogasix-edgewater/cr_104853
  465
 END:VEVENT
 BEGIN:VEVENT
-UID:0f7391f7-92cb-4c95-aab5-5ecfc6a574f5
+UID:2478de5f-de4e-4b8c-86da-2828297616c0
 SEQUENCE:0
-DTSTAMP:20270101T220014Z
+DTSTAMP:20270102T023706Z
 DTSTART:20270111T130000Z
 DTEND:20270111T140000Z
 SUMMARY:Workshop - 60 min ($100) — Jane K — 12 spots
